@@ -1,0 +1,9 @@
+✔ [18355/18371] Built MemoryInMotion.PeriodicExistence (4.1s)
+✔ [18357/18371] Built MemoryInMotion.History (4.1s)
+✔ [18359/18371] Built MemoryInMotion.EMA (4.2s)
+✔ [18361/18371] Built MemoryInMotion.Geometry (4.3s)
+✔ [18363/18371] Built MemoryInMotion.PeriodicBounds (4.5s)
+✔ [18365/18371] Built MemoryInMotion.InvariantSector (4.5s)
+✔ [18367/18371] Built MemoryInMotion.Exchange (4.1s)
+✔ [18369/18371] Built MemoryInMotion (3.6s)
+Build completed successfully (18371 jobs).

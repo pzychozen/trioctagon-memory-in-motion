@@ -1,0 +1,73 @@
+[
+  {
+    "probe": 1,
+    "command": [
+      "python",
+      "-B",
+      "evidence/replays/memory_motion_probe_01.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.0780000000086147,
+    "input_sha256": "5f25f66b9544519f5158615322eda68bdc620c9aeb510f3cb5ab35b83fa74248",
+    "stdout_sha256": "f6b18d448b60b60c939e61cca08a21ac4096b019fd5793ea72095fd3bfe4affe",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_note": "Executable and archive locations normalized for publication; original input/output hashes retained."
+  },
+  {
+    "probe": 2,
+    "command": [
+      "python",
+      "-B",
+      "evidence/replays/memory_motion_probe_02.py",
+      "bundled-kernel-archive.zip"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.7969999999913853,
+    "input_sha256": "abf60356ccdd726a97e96aca32dfcc7fd69188719d5017c9554289fd3c78161d",
+    "stdout_sha256": "889c58c49f94810d80cbfa62c5f565c3e18c90228fc18fa1e63b7c64b0ad8f6a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_note": "Executable and archive locations normalized for publication; original input/output hashes retained."
+  },
+  {
+    "probe": 3,
+    "command": [
+      "python",
+      "-B",
+      "evidence/replays/memory_motion_probe_03.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.4070000000065193,
+    "input_sha256": "3bc78bbe593f45bdb540d82f2caf2c33f87574beffd7caf7cc49322fc380951c",
+    "stdout_sha256": "dda5fefed496c5a5757e73bb518454b54cf98e394444573ea81587dfabaa45ce",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_note": "Executable and archive locations normalized for publication; original input/output hashes retained."
+  },
+  {
+    "probe": 4,
+    "command": [
+      "python",
+      "-B",
+      "evidence/replays/memory_motion_probe_04.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 10.296000000002095,
+    "input_sha256": "89c104041207d609fc7b33b5f7b36bc758440dbcf58de1b6b4ff1649ddbd3bd4",
+    "stdout_sha256": "54f920abc7acab7c449948c176222bb0f9da9c023aba5227398c80413be06a7d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_note": "Executable and archive locations normalized for publication; original input/output hashes retained."
+  },
+  {
+    "probe": 5,
+    "command": [
+      "python",
+      "-B",
+      "evidence/replays/memory_motion_probe_05.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 5.828000000008615,
+    "input_sha256": "660eacc2c28cc29228f8ef7eefd2ad2fd3733d446fd635729a5f5576bc74e5f2",
+    "stdout_sha256": "f48f5ec86b336c1aaab67a137ffd9e74de3067c1bcf816add70e12012a450534",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_note": "Executable and archive locations normalized for publication; original input/output hashes retained."
+  }
+]

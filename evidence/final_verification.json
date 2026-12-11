@@ -1,0 +1,28 @@
+{
+  "verified_at": "2026-12-11T08:41:24.337203+00:00",
+  "original_inputs": 14,
+  "source_files": 79,
+  "original_replays_passed": 5,
+  "replay_source_and_log_hashes": "pass",
+  "lean_theorems": 34,
+  "scientific_claims": 22,
+  "project_placeholder_scan": "pass",
+  "axiom_audit": "standard foundations only",
+  "lean_source_hashes": {
+    "lean/MemoryInMotion/Basic.lean": "e0e3dd51699b04dc0529d7f4c4043bb34ab07bb8829f291e387018659e21d845",
+    "lean/MemoryInMotion/EMA.lean": "fe5208d45b168b358bda0434d0e231a13e4d8b9100ca16161b45715d4f2ec401",
+    "lean/MemoryInMotion/Exchange.lean": "6cd7cd3bd04a223ae26712b9b947a51e4a543f27d4dab7e4bf5daac8cb0cc53c",
+    "lean/MemoryInMotion/Geometry.lean": "6605624da9fef68cd86aee18fb6363be24ec824fbc302558b3bdf849d6725064",
+    "lean/MemoryInMotion/History.lean": "9eede8ab6365bba302f5dbb032ed9a1d930d452c9dec00049636e1d37f71d81b",
+    "lean/MemoryInMotion/InvariantSector.lean": "c0d0f6425e6382cd6cd00a046df888a2e01002a2f4facba27e445efd40e255f8",
+    "lean/MemoryInMotion/PeriodicBounds.lean": "841e436f7efcb7b9262919b1ede67f12eb0e47ea43523ba5c2bedd10bcd67b23",
+    "lean/MemoryInMotion/PeriodicExistence.lean": "30bee1842edb7dcf94ad93b73ff39a3a965fcef842ac2429aed1ad791191485e",
+    "lean/MemoryInMotion.lean": "c299204b8a764065df38dc5e9ba8ca4579848aaf87f9b9bc68a187bb53349e46"
+  },
+  "final_build_log_sha256": "68c40f2320ce83072354666041cf8d7ff6238c0f088d80b890c29439fd8e4ab2",
+  "final_axiom_log_sha256": "5c0835ad96157f152ebcdefc76313463810a49c2b30856aae808915198835ae9",
+  "paper_sha256": "32c92f8e2bda45f8390b71450f2fb076458a33721c8c9f4286ff42db3792f5ca",
+  "paper_layout": "10 pages rendered and inspected; no overfull boxes",
+  "status": "review candidate; not published",
+  "scope": "Memory in Motion only; TORMENT and Nornweave roadmaps remain separate"
+}

@@ -1,0 +1,110 @@
+{
+  "N": 64,
+  "amplitude": 0.4,
+  "period": 6.74125587005557,
+  "periods": 20,
+  "rtol": 2e-11,
+  "atol": 2e-13,
+  "runs": [
+    {
+      "kind": "symmetric_carrier",
+      "eps": 0.001,
+      "initial_invariant_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_invariant_drift": [
+        1.021405182655144e-14,
+        1.687538997430238e-14,
+        0.0,
+        1.7319479184152442e-14
+      ],
+      "initial_orbital_distance": 0.00015073015132481153,
+      "max_orbital_distance": 0.00015081534289431163,
+      "final_orbital_distance": 0.00014415607587786562,
+      "signed_area": -1.1182079011256125e-16
+    },
+    {
+      "kind": "antisymmetric_carrier",
+      "eps": 0.001,
+      "initial_invariant_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_invariant_drift": [
+        2.1094237467877974e-14,
+        3.9968028886505635e-14,
+        0.0,
+        3.907985046680551e-14
+      ],
+      "initial_orbital_distance": 0.0005257003377442453,
+      "max_orbital_distance": 0.0005257004272393495,
+      "final_orbital_distance": 0.0005255844809798739,
+      "signed_area": -2.5033003314013834e-06
+    },
+    {
+      "kind": "receiver_offset",
+      "eps": 0.001,
+      "initial_invariant_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_invariant_drift": [
+        2.1760371282653068e-14,
+        3.952393967665557e-14,
+        0.0,
+        4.04121180963557e-14
+      ],
+      "initial_orbital_distance": 0.0012582432881642638,
+      "max_orbital_distance": 0.0012598502195261254,
+      "final_orbital_distance": 0.001172371500006701,
+      "signed_area": 1.1311697505547406e-16
+    },
+    {
+      "kind": "native_offset",
+      "eps": 0.001,
+      "initial_invariant_difference": [
+        0.0,
+        4.440892098500626e-16,
+        0.0,
+        4.440892098500626e-16
+      ],
+      "max_invariant_drift": [
+        2.020605904817785e-14,
+        3.863576125695545e-14,
+        0.0,
+        3.952393967665557e-14
+      ],
+      "initial_orbital_distance": 0.001325146008881238,
+      "max_orbital_distance": 0.001607259334658699,
+      "final_orbital_distance": 0.0015755007638391795,
+      "signed_area": -1.4574229267252815e-16
+    },
+    {
+      "kind": "common_phase",
+      "eps": 0.001,
+      "initial_invariant_difference": [
+        2.220446049250313e-16,
+        -4.5456295780788025e-06,
+        0.004545628062564055,
+        -4.440892098500626e-16
+      ],
+      "max_invariant_drift": [
+        5.773159728050814e-15,
+        9.769962616701378e-15,
+        1.5612511283791264e-17,
+        1.1102230246251565e-14
+      ],
+      "initial_orbital_distance": 0.001576234072092284,
+      "max_orbital_distance": 0.001576234072092288,
+      "final_orbital_distance": 0.001576234072092288,
+      "signed_area": 2.911173759623921e-17
+    }
+  ]
+}

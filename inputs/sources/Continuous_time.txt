@@ -1,0 +1,949 @@
+Continuous-Time Recursive Temporality and Analytical Bounds for
+                Structured Symmetry Breaking
+                            Hilmir F. Halldórsson & ChatGPT 5.2
+
+                                          January 22, 2026
+
+
+                                               Abstract
+       In prior work we identified recursive time—state-dependent temporal phase evolution—as
+   a sufficient mechanism for symmetry breaking in an otherwise contracting minimal discrete
+   system. In this paper we extend the framework to continuous time, eliminate reliance on dis-
+   continuous or artificially clipped warp functions, and derive analytical estimates for the critical
+   symmetry-breaking boundary. We formulate a smooth two-dimensional nonlinear dynamical
+   system in which the phase velocity depends on system state, perform variational analysis on
+   paired trajectories, and derive a sufficient condition for amplification via the dominant Lya-
+   punov exponent. This yields an explicit scaling prediction for the critical recursion strength
+   κc (ω), which is verified numerically. The results establish recursive temporality as a robust and
+   analytically tractable mechanism for structured symmetry breaking.
+
+
+
+
+                                                   1
+Contents
+1 Introduction                                                                                         3
+
+2 Continuous-Time Recursive Model                                                                      3
+
+3 Smooth Warp Families                                                                                  3
+
+4 Linearized Two-Trajectory Dynamics                                                                    4
+
+5 Averaged Growth Rate and Scaling of κc (ω)                                                           4
+
+6 Numerical Verification                                                                               4
+
+7 Generalized Mechanism                                                                                5
+
+8 Discussion                                                                                           5
+
+9 Conclusion                                                                                           5
+
+10 Variational Dynamics and Lyapunov Formulation                                                       6
+   10.1 Variational System . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   6
+   10.2 Maximal Lyapunov Exponent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6
+
+11 Two-Time-Scale Approximation and an Analytical Threshold                                        7
+   11.1 Reduction to a Second-Order Equation . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+   11.2 Averaged Growth Rate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+   11.3 Role of Warp Sharpness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+   11.4 Floquet framing in the rapid-phase regime . . . . . . . . . . . . . . . . . . . . . . . . 8
+   11.5 Small-A expansions of the cycle averages . . . . . . . . . . . . . . . . . . . . . . . . . 9
+   11.6 A small-A threshold estimate consistent with Floquet growth . . . . . . . . . . . . . 10
+
+A Bessel Expansions for sin(E0 + A sin ϕ) and Closed-Form Averages                                     11
+  A.1 Jacobi–Anger identities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      11
+  A.2 Fourier series for S(ϕ) and C(ϕ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       11
+  A.3 Closed-form cycle averages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     12
+  A.4 Second-moment identities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       12
+  A.5 Derivative term S ′ (ϕ) and harmonic content . . . . . . . . . . . . . . . . . . . . . . .       13
+  A.6 Remarks on ⟨|S|⟩ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     13
+  A.7 Exact Fourier coefficients for S(ϕ) and S ′ (ϕ) (truncated Floquet models) . . . . . . .         13
+  A.8 Magnus Expansion for the Monodromy Matrix . . . . . . . . . . . . . . . . . . . . .              16
+  A.9 A commutator-vanishing lemma (no symmetry breaking without recursion or time
+      dependence) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    18
+
+
+
+
+                                                   2
+1    Introduction
+Previous work demonstrated empirically that symmetry breaking in a minimal recursive system
+does not arise from forcing, nonlinearity, or feedback alone, but emerges only when the temporal
+phase itself becomes state-dependent. That work established the phenomenon computationally and
+extracted a structured phase boundary.
+   The present paper extends the framework in three directions:
+    • Formulating a continuous-time analogue of the recursive-time system,
+    • Replacing clipped singular warp functions with smooth bounded families,
+    • Deriving analytical bounds for the symmetry-breaking threshold.
+   The objective is not to propose a physical theory, but to establish recursive temporality as a
+mathematically coherent and general mechanism in nonlinear dynamical systems.
+
+
+2    Continuous-Time Recursive Model
+We consider a continuous system with state variable ρ(t) ∈ [0, 1] and phase variable ϕ(t) ∈ R:
+
+
+                                    ϕ̇ = ω + κW (ρ),                                             (1)
+                                    ρ̇ = ν(1 − ρ) sin(E0 + A sin ϕ),                             (2)
+    where:
+    • ω is the base clock rate,
+    • κ controls recursive temporal feedback,
+    • ν is the coupling strength,
+    • A is forcing amplitude,
+    • W (ρ) is a bounded smooth warp function.
+   When κ = 0, the phase evolves autonomously and the system is contracting under the conditions
+studied. Recursive time is introduced solely through the κW (ρ) term.
+
+
+3    Smooth Warp Families
+To avoid reliance on singular functions, we define smooth warp families with adjustable sharpness:
+
+                                           tanh(α(x − x0 ))
+                                  Wα (x) =                  , α > 0.                              (3)
+                                               tanh(α)
+   As α increases, Wα approaches a steep transition near x0 but remains differentiable for all finite
+α. This allows investigation of sensitivity-induced symmetry breaking in fully smooth systems.
+   Other equivalent bounded families such as
+                                                 α(x − x0 )
+                                     Wα (x) = p
+                                               1 + α2 (x − x0 )2
+exhibit the same qualitative behavior. The mechanism is therefore independent of singularities.
+
+                                                   3
+4    Linearized Two-Trajectory Dynamics
+Let (ρ, ϕ) and (ρ + δρ, ϕ + δϕ) denote two nearby trajectories. Linearizing Eqs. (1)–(2) yields:
+                                                          
+                                 d δρ          ∂ρ ρ̇  ∂ϕ ρ̇   δρ
+                                         =       ′                 .
+                                dt δϕ        κW (ρ) 0         δϕ
+   The crucial new term is ∂ρ ϕ̇ = κW ′ (ρ), which does not exist in non-recursive systems. This
+term couples small state differences into clock divergence.
+
+
+5    Averaged Growth Rate and Scaling of κc (ω)
+Assuming ϕ evolves faster than ρ (large ω regime), we apply averaging over the phase. The dominant
+growth contribution arises from the loop:
+
+                                          δρ → δϕ → δρ.
+    This yields an approximate growth rate of the form:
+
+                                           κνA
+                                       λeff ∼    ⟨|W ′ (ρ)|⟩.                                      (4)
+                                             ω
+    Symmetry breaking corresponds to λeff > 0, giving the approximate threshold:
+
+                                           κc (ω) ∼ C ω,                                           (5)
+    for some constant C determined by ν, A, and the warp steepness.
+    This predicts a linear scaling between the critical recursion strength and base clock rate, con-
+sistent with the empirical phase boundary observed in discrete experiments.
+
+
+6    Numerical Verification
+We numerically integrated Eqs. (1)–(2) using smooth warp families for a grid of (κ, ω) values. For
+each parameter pair we measured symmetry amplification using paired initial conditions.
+   The resulting gain heatmaps exhibit:
+
+    • a well-defined symmetry-preserving region for κ < κc (ω),
+
+    • structured amplification bands above threshold,
+
+    • critical curves approximately linear in ω.
+
+   These results confirm that the symmetry-breaking mechanism persists in continuous time and
+does not depend on singularities or discretization.
+
+
+
+
+                                                   4
+7    Generalized Mechanism
+The present analysis suggests the following general form:
+
+                                   ẋ = f (x, ϕ),   ϕ̇ = ω + κW (x),
+    where f is contracting for fixed ϕ.
+    Proposition (informal): For sufficiently steep W and sufficiently large κ, the coupled system
+admits a positive Lyapunov exponent even when f is contracting. Thus recursive temporality alone
+is sufficient to induce structured symmetry breaking.
+    This identifies recursive time as a new mechanism class distinct from chaos, noise, or instability
+of structure.
+
+
+8    Discussion
+The transition from discrete recursion to continuous-time theory shows that recursive temporal-
+ity is not an artifact of numerics but a genuine dynamical mechanism. The removal of singular
+warp functions demonstrates robustness. The analytical scaling estimate for κc (ω) elevates the
+phenomenon from empirical observation to theoretical structure.
+    This positions recursive temporality as a candidate universality class for emergence in minimal
+nonlinear systems.
+
+
+9    Conclusion
+We have:
+
+    • Formulated a continuous-time recursive system,
+
+    • Demonstrated symmetry breaking using smooth warp functions,
+
+    • Derived analytical scaling for the phase boundary,
+
+    • Verified predictions numerically.
+
+    Recursive time thus constitutes a minimal, robust, and analytically tractable mechanism for
+structured symmetry breaking in contracting systems.
+
+
+
+
+                                                    5
+10      Variational Dynamics and Lyapunov Formulation
+We formalize symmetry breaking as the emergence of exponential sensitivity to mirrored perturba-
+tions in the continuous-time recursive system. Consider the state vector
+                                                       
+                                                   ρ(t)
+                                          y(t) ≡          ,
+                                                  ϕ(t)
+with dynamics
+                                     ρ̇ = f (ρ, ϕ) := ν(1 − ρ) S(ϕ),                             (6)
+                                     ϕ̇ = g(ρ) := ω + κW (ρ),                                    (7)
+where                                                        
+                                      S(ϕ) ≡ sin E0 + A sin ϕ ,
+and W is smooth and bounded with W ′ ∈ L∞ .
+
+10.1     Variational System
+Let y(t) be a reference trajectory and let δy(t) denote an infinitesimal perturbation. The linearized
+evolution is
+                                           d
+                                             δy(t) = J(t) δy(t),                                  (8)
+                                         dt
+where J(t) is the Jacobian of (f, g) evaluated along y(t):
+                                                            
+                                     ∂ρ f (ρ, ϕ) ∂ϕ f (ρ, ϕ)
+                            J(t) =                                              .
+                                       g ′ (ρ)        0       (ρ,ϕ)=(ρ(t),ϕ(t))
+
+     From Eq. (6) and (7),
+                                      ∂ρ f (ρ, ϕ) = −ν S(ϕ),                                     (9)
+                                                               ′
+                                      ∂ϕ f (ρ, ϕ) = ν(1 − ρ) S (ϕ),                             (10)
+                                            ′          ′
+                                          g (ρ) = κW (ρ),                                       (11)
+with
+                                d
+                      S ′ (ϕ) =    sin(E0 + A sin ϕ) = A cos ϕ cos(E0 + A sin ϕ).               (12)
+                               dϕ
+     Thus the explicit variational system becomes
+                                       −νS(ϕ(t)) ν(1 − ρ(t))S ′ (ϕ(t))
+                                                                    
+                        d δρ                                             δρ
+                                  =                                           .                 (13)
+                        dt δϕ          κW ′ (ρ(t))          0            δϕ
+
+10.2     Maximal Lyapunov Exponent
+Define the fundamental matrix Φ(t) by Φ̇(t) = J(t)Φ(t) with Φ(0) = I. The maximal Lyapunov
+exponent is
+                                                  1
+                                   λmax = lim sup log ∥Φ(t)∥.                                  (14)
+                                             t→∞ t
+Symmetry breaking (amplification of mirrored perturbations) corresponds to λmax > 0, while con-
+traction corresponds to λmax < 0.
+    The key structural observation is that for κ = 0 we have g ′ (ρ) ≡ 0, so the Jacobian becomes
+upper triangular and no clock-to-state feedback exists. For κ > 0, the term κW ′ (ρ) injects a new
+coupling channel δρ 7→ δϕ, enabling desynchronization.
+
+                                                   6
+11     Two-Time-Scale Approximation and an Analytical Threshold
+We now derive an analytical estimate for the onset of positive growth in the regime where phase
+evolves rapidly relative to ρ. When ω is sufficiently large compared to ν, we may treat ϕ(t) as a
+fast variable and ρ(t) as slowly varying over a phase cycle.
+
+11.1    Reduction to a Second-Order Equation
+Differentiate the δϕ equation in (13):
+                                             ˙ = κW ′ (ρ) δρ.
+                                            δϕ
+
+Using the δρ equation to eliminate δρ yields (formally)
+                                    ¨ = κW ′ (ρ) δρ
+                                   δϕ             ˙ + κW ′′ (ρ)ρ̇ δρ.                            (15)
+
+Neglecting the W ′′ ρ̇ term at leading order in the slow-variation limit, and substituting
+                                  ˙ ≈ −νS(ϕ)δρ + ν(1 − ρ)S ′ (ϕ)δϕ,
+                                 δρ
+
+we obtain the approximate oscillator-like equation
+
+                       δϕ             ˙ ≈ κν(1 − ρ(t))W ′ (ρ(t)) S ′ (ϕ(t)) δϕ.
+                        ¨ + νS(ϕ(t)) δϕ                                                          (16)
+
+    Equation (16) is a parametrically driven linear equation with time-dependent coefficients inher-
+ited from ϕ(t) and ρ(t). The right-hand side acts as a time-varying stiffness term with amplitude
+proportional to κν(1 − ρ)W ′ (ρ).
+
+11.2    Averaged Growth Rate
+Over one phase cycle, ϕ advances approximately at rate ϕ̇ ≈ ω (the κW (ρ) contribution is higher
+order in the rapid-phase regime). Thus for averaging we set ϕ(t) ≈ ωt and treat ρ as constant over
+a cycle.
+    Define the cycle averages                    Z 2π
+                                               1
+                                   ⟨Q(ϕ)⟩ :=          Q(ϕ) dϕ.                                (17)
+                                              2π 0
+Since S(ϕ) and S ′ (ϕ) are bounded and oscillatory, the averaged damping term is governed by ⟨S(ϕ)⟩
+and the averaged excitation strength scales with ⟨|S ′ (ϕ)|⟩ (or a signed correlation if phase locking
+occurs).
+    A conservative sufficient condition for growth is obtained by comparing typical excitation mag-
+nitude to typical damping magnitude:
+
+                             κν(1 − ρ̄) |W ′ (ρ̄)| ⟨|S ′ (ϕ)|⟩ ≳ ω ν ⟨|S(ϕ)|⟩,                   (18)
+
+where ρ̄ denotes a representative value over the relevant attractor region.
+   Rearranging yields an explicit threshold scaling:
+                                                                ⟨|S(ϕ)|⟩
+                         κc (ω) ≈ C ω,         C :=                                   .          (19)
+                                                      (1 − ρ̄) |W ′ (ρ̄)| ⟨|S ′ (ϕ)|⟩
+    Thus the critical recursion strength scales linearly with the base clock rate ω in the rapid-phase
+regime, and decreases with increasing warp steepness |W ′ |.
+
+                                                    7
+11.3    Role of Warp Sharpness
+For the smooth warp family Wα , we typically have |Wα′ (ρ̄)| ∼ α near the transition region. Conse-
+quently,
+                                                    ω
+                                           κc (ω) ∝ ,                                          (20)
+                                                    α
+predicting that sharper (but still smooth) warps require smaller κ to induce symmetry breaking.
+This matches the qualitative empirical finding that “tan-like” sensitivity lowers the symmetry-
+breaking threshold without requiring singularities.
+
+11.4    Floquet framing in the rapid-phase regime
+In the regime where the phase variable advances approximately uniformly,
+
+                             ϕ(t) ≈ ωt     (with ω ≫ ν and moderate κ),                            (21)
+
+the Jacobian in the variational system (13) becomes (approximately) periodic in time with period
+                                                          2π
+                                                    T =      .
+                                                          ω
+Specifically, the coefficients depend on S(ϕ(t)) and S ′ (ϕ(t)), and therefore inherit 2π-periodicity in
+ϕ.
+   Let the linear system be written compactly as
+                                                                     
+                                                                δρ(t)
+                                 ż(t) = J(t) z(t),  z(t) =             ,                           (22)
+                                                                δϕ(t)
+
+with J(t + T ) = J(t) (approximately). Define the fundamental matrix Φ(t) by
+
+                                   Φ̇(t) = J(t)Φ(t),             Φ(0) = I.
+
+The monodromy matrix over one period is
+
+                                               M := Φ(T ).                                         (23)
+
+Its eigenvalues {µ1 , µ2 } are the Floquet multipliers. The corresponding Floquet exponents are
+                                           1
+                                    λi =     log |µi |,          i ∈ {1, 2},                       (24)
+                                           T
+and the maximal Lyapunov exponent in the periodic approximation is
+                                                            1
+                                    λmax = max λi =           log ρ(M ),                           (25)
+                                                i           T
+where ρ(M ) is the spectral radius. Symmetry breaking corresponds to λmax > 0, i.e. ρ(M ) > 1.
+   This framing provides a concrete computational route to κc (ω) in continuous time: for each ω,
+one may vary κ until the monodromy matrix crosses unit spectral radius.
+
+
+
+
+                                                      8
+11.5    Small-A expansions of the cycle averages
+To connect the Floquet picture to explicit analytic estimates, we compute small-A expansions of
+the key periodic functions
+                                                                    d
+                    S(ϕ) = sin(E0 + A sin ϕ),          S ′ (ϕ) =      sin(E0 + A sin ϕ).
+                                                                   dϕ
+A Taylor expansion in A gives
+
+                                                            A2
+                     S(ϕ) = sin E0 + A cos E0 sin ϕ −          sin E0 sin2 ϕ + O(A3 ),               (26)
+                                                            2
+                    S ′ (ϕ) = A cos ϕ cos(E0 + A sin ϕ)
+                          = A cos E0 cos ϕ − A2 sin E0 sin ϕ cos ϕ + O(A3 ).                         (27)
+
+   Denote cycle averages by                          Z 2π
+                                               1
+                                       ⟨Q⟩ :=               Q(ϕ) dϕ.
+                                              2π       0
+
+Using ⟨sin ϕ⟩ = 0, ⟨cos ϕ⟩ = 0, and ⟨sin2 ϕ⟩ = ⟨cos2 ϕ⟩ = 12 , we obtain:
+
+Mean drift (signed) average.
+
+                                                   A2
+                                                     
+                                  ⟨S⟩ = sin E0 1 −      + O(A4 ).                                    (28)
+                                                   4
+
+In particular, if sin E0 ̸= 0, the averaged damping term in the variational system has a nonzero
+mean of order ν sin E0 .
+
+Second-moment average (useful for RMS bounds).                       Squaring (26) and averaging yields
+
+                                                    A2
+                               ⟨S 2 ⟩ = sin2 E0 +      cos(2E0 ) + O(A4 ).                           (29)
+                                                    2
+   For the derivative term, squaring (27) and averaging gives the leading-order result
+
+                                                  A2
+                                   ⟨(S ′ )2 ⟩ =      cos2 E0 + O(A4 ).                               (30)
+                                                  2
+Note that ⟨S ′ ⟩ = 0 by periodicity, so the excitation enters through oscillatory modulation (Floquet/Hill-
+type structure) rather than a mean bias.
+
+Approximation to ⟨|S|⟩ away from zeros. If | sin E0 | is bounded away from zero (so S(ϕ) does
+not change sign over the cycle for sufficiently small A), then |S(ϕ)| = sgn(sin E0 ) S(ϕ) and
+
+                                                      A2
+                                                         
+                               ⟨|S|⟩ ≈ | sin E0 | 1 −       + O(A4 ).                         (31)
+                                                       4
+
+Near sin E0 ≈ 0, the sign changes and ⟨|S|⟩ must be treated separately (e.g. via numerical quadra-
+ture or Bessel-function identities).
+
+
+
+                                                      9
+11.6    A small-A threshold estimate consistent with Floquet growth
+In the rapid-phase regime, the periodic linear system (22) admits a Floquet analysis. A conservative
+analytic estimate for the onset of ρ(M ) > 1 can be expressed in terms of RMS magnitudes of the
+periodic coefficients. Using the dominant coupling pathway
+                                        κW ′ (ρ)     ν(1−ρ)S ′ (ϕ)
+                                    δρ −−−−−→ δϕ −−−−−−−−→ δρ,
+
+one obtains a sufficient growth criterion of the schematic form
+
+                              κ (1 − ρ̄) |W ′ (ρ̄)| ⟨(S ′ )2 ⟩ ≳ ω ⟨S 2 ⟩,
+                                                   p              p
+                                                                                                 (32)
+
+where ρ̄ is a representative value on the attractor (slowly varying over a cycle). Substituting
+(29)–(30) yields, to leading order in A,
+                                       q
+                                                         2
+                                          sin2 E0 + A2 cos(2E0 )
+                          κc (ω) ∝ ω                                 + O(A).             (33)
+                                      (1 − ρ̄) |W ′ (ρ̄)| |A cos
+                                                              √ 0
+                                                               2
+                                                                 E |
+
+
+
+In particular, for fixed (E0 , ρ̄) and small A with cos E0 ̸= 0, the scaling remains
+
+                                        κc (ω) ∼ C(E0 , ρ̄, W ) ω,                               (34)
+
+and decreases inversely with warp steepness |W ′ (ρ̄)|, consistent with the empirical observation that
+sharper warps lower the symmetry-breaking threshold.
+   We stress that (32)–(33) are conservative estimates intended to capture the correct scaling and
+parameter dependence. The exact boundary κc (ω) depends on the full monodromy matrix (23)
+and therefore includes phase-correlation effects beyond RMS balancing.
+
+
+
+
+                                                   10
+A     Bessel Expansions for sin(E0 +A sin ϕ) and Closed-Form Averages
+This appendix records standard Jacobi–Anger (Fourier–Bessel) expansions for
+
+                        S(ϕ) ≡ sin(E0 + A sin ϕ),             C(ϕ) ≡ cos(E0 + A sin ϕ),
+
+which provide closed-form expressions for Fourier coefficients and certain cycle averages beyond
+the small-A regime. These identities are purely mathematical tools used to analyze the periodic
+coefficients appearing in the variational and Floquet formulations.
+
+A.1    Jacobi–Anger identities
+The Jacobi–Anger expansions state that
+                                                       ∞
+                                                       X
+                                        iA sin ϕ
+                                       e           =          Jn (A) einϕ ,                                        (35)
+                                                       n=−∞
+
+where Jn (·) are Bessel functions of the first kind. Taking real and imaginary parts yields the
+standard trigonometric forms:
+                                                             ∞
+                                                             X
+                            cos(A sin ϕ) = J0 (A) + 2              J2m (A) cos(2mϕ),                               (36)
+                                                             m=1
+                                               ∞
+                                               X                              
+                            sin(A sin ϕ) = 2           J2m+1 (A) sin (2m + 1)ϕ .                                   (37)
+                                               m=0
+
+    Using angle addition,
+
+                    sin(E0 + A sin ϕ) = sin E0 cos(A sin ϕ) + cos E0 sin(A sin ϕ),                                 (38)
+                    cos(E0 + A sin ϕ) = cos E0 cos(A sin ϕ) − sin E0 sin(A sin ϕ).                                 (39)
+
+Substituting (36)–(37) gives explicit Fourier series in ϕ.
+
+A.2    Fourier series for S(ϕ) and C(ϕ)
+Combining (36)–(37) with (38) yields
+                          ∞
+              "                             #        " ∞                           #
+                          X                             X                        
+ S(ϕ) = sin E0 J0 (A) + 2   J2m (A) cos(2mϕ) + cos E0 2   J2m+1 (A) sin (2m + 1)ϕ . (40)
+                             m=1                                          m=0
+
+Similarly, from (39),
+                             ∞                                            ∞
+                "                                       #             "                                       #
+                             X                                            X                               
+ C(ϕ) = cos E0 J0 (A) + 2          J2m (A) cos(2mϕ) − sin E0 2                  J2m+1 (A) sin (2m + 1)ϕ           . (41)
+                             m=1                                          m=0
+
+   These expansions are useful for (i) computing cycle averages exactly, and (ii) identifying which
+harmonics dominate the Floquet forcing terms.
+
+
+
+
+                                                        11
+A.3    Closed-form cycle averages
+                                1
+                                   R 2π
+Define the cycle average ⟨Q⟩ = 2π   0 Q(ϕ) dϕ. Using orthogonality of trigonometric modes, only
+the constant term in the Fourier series contributes to ⟨Q⟩.
+
+Mean of S(ϕ).     From (40), the constant term is sin E0 J0 (A), hence
+
+                                ⟨sin(E0 + A sin ϕ)⟩ = sin E0 J0 (A).                                (42)
+
+Mean of C(ϕ).     From (41),
+
+                                ⟨cos(E0 + A sin ϕ)⟩ = cos E0 J0 (A).                                (43)
+
+Mean of sin(A sin ϕ) and cos(A sin ϕ).     Directly from (36)–(37),
+
+                          ⟨sin(A sin ϕ)⟩ = 0,       ⟨cos(A sin ϕ)⟩ = J0 (A).                        (44)
+
+A.4    Second-moment identities
+Second moments are relevant for RMS-style bounds in the Floquet threshold estimates. These can
+also be expressed in closed form using Bessel identities.
+
+Mean of cos(2A sin ϕ).    Applying (36) with 2A gives
+
+                                     ⟨cos(2A sin ϕ)⟩ = J0 (2A).                                     (45)
+
+Means of cos2 (A sin ϕ) and sin2 (A sin ϕ).     Using cos2 x = 1+cos(2x)
+                                                                   2     and sin2 x = 1−cos(2x)
+                                                                                          2     ,
+
+                                                   1
+                                 ⟨cos2 (A sin ϕ)⟩ =  [1 + J0 (2A)] ,                                (46)
+                                                   2
+                                                   1
+                                 ⟨sin2 (A sin ϕ)⟩ = [1 − J0 (2A)] .                                 (47)
+                                                   2
+
+Mean of S(ϕ)2 = sin2 (E0 + A sin ϕ).     Using sin2 x = 1−cos(2x)
+                                                            2     ,
+
+                                         1
+                               S(ϕ)2 =
+                                                                 
+                                           1 − cos 2E0 + 2A sin ϕ .
+                                         2
+Then, expanding the cosine term and averaging with (43) (at doubled arguments) gives
+                                                   1
+                          sin2 (E0 + A sin ϕ) =      [1 − cos(2E0 ) J0 (2A)] .                      (48)
+                                                   2
+Similarly,
+                                                   1
+                          cos2 (E0 + A sin ϕ) =      [1 + cos(2E0 ) J0 (2A)] .                      (49)
+                                                   2
+
+
+
+
+                                                   12
+A.5      Derivative term S ′ (ϕ) and harmonic content
+Recall
+                          d
+             S ′ (ϕ) =      sin(E0 + A sin ϕ) = A cos ϕ cos(E0 + A sin ϕ) = A cos ϕ C(ϕ).
+                         dϕ
+Substituting the Fourier series (41) shows that S ′ (ϕ) is a product of cos ϕ with a Fourier–Bessel
+series. Consequently, S ′ (ϕ) contains only harmonics shifted by one:
+
+  cos ϕ · cos(2mϕ) ⇝ cos((2m ± 1)ϕ),           cos ϕ · sin((2m + 1)ϕ) ⇝ sin((2m + 2)ϕ), sin(2mϕ).
+
+This explicit harmonic structure helps explain why the onset of symmetry breaking in the Floquet
+picture depends on resonance-like bands in (κ, ω): the warp term creates state-dependent phase
+drift, while S ′ (ϕ) supplies a structured set of periodic modulation frequencies.
+
+A.6      Remarks on ⟨|S|⟩
+While ⟨S⟩ and ⟨S 2 ⟩ admit closed forms, ⟨|S|⟩ generally does not reduce to a simple Bessel expression
+because the absolute value depends on the location of zeros of S(ϕ) as a function of (E0 , A). In
+practice:
+
+   • If S(ϕ) does not change sign over ϕ (e.g., | sin E0 | sufficiently large and A not too large), then
+     ⟨|S|⟩ = |⟨S⟩| = | sin E0 | |J0 (A)|.
+
+   • Otherwise, ⟨|S|⟩ is best computed numerically as a one-dimensional quadrature, which is
+     cheap and stable.
+
+For the analytical threshold estimates in the main text, second moments such as (48) are typically
+sufficient to obtain conservative bounds.
+
+A.7      Exact Fourier coefficients for S(ϕ) and S ′ (ϕ) (truncated Floquet models)
+This subsection records explicit Fourier coefficients for
+                                                                  d
+                    S(ϕ) = sin(E0 + A sin ϕ),        S ′ (ϕ) =      sin(E0 + A sin ϕ),
+                                                                 dϕ
+
+enabling a finite-dimensional (truncated) Floquet approximation in which the periodic linear system
+is represented using a finite set of harmonics.
+
+Fourier series conventions.         We write real Fourier series in the form
+                                           ∞
+                                           X                        
+                               S(ϕ) = a0 +    an cos(nϕ) + bn sin(nϕ) ,                            (50)
+                                            n=1
+
+and similarly for C(ϕ) = cos(E0 + A sin ϕ).
+
+
+
+
+                                                   13
+Coefficients for S(ϕ)
+From Eq. (40), S(ϕ) contains only even cosine harmonics and odd sine harmonics. Specifically:
+
+                                    a0 = sin E0 J0 (A),                                           (51)
+                                  a2m = 2 sin E0 J2m (A),           m ≥ 1,                        (52)
+                                a2m+1 = 0,           m ≥ 0,                                       (53)
+                                b2m+1 = 2 cos E0 J2m+1 (A),            m ≥ 0,                     (54)
+                                  b2m = 0,           m ≥ 1.                                       (55)
+
+     Thus a truncated approximation retaining harmonics up to order N is obtained by keeping all
+an , bn with n ≤ N using (51)–(55).
+
+Coefficients for C(ϕ)
+Similarly, from Eq. (41), C(ϕ) contains even cosine harmonics and odd sine harmonics:
+
+                                   ã0 = cos E0 J0 (A),                                           (56)
+                                 ã2m = 2 cos E0 J2m (A),           m ≥ 1,                        (57)
+                               ã2m+1 = 0,           m ≥ 0,                                       (58)
+                               b̃2m+1 = −2 sin E0 J2m+1 (A),            m ≥ 0,                    (59)
+                                  b̃2m = 0,          m ≥ 1.                                       (60)
+
+Coefficients for S ′ (ϕ)
+We have the exact identity
+                                           S ′ (ϕ) = A cos ϕ C(ϕ),                                (61)
+with C(ϕ) given by (50) using coefficients ãn , b̃n . Multiplying by cos ϕ shifts harmonics by ±1 via
+
+                       cos ϕ cos(nϕ) = 12 cos((n + 1)ϕ) + cos((n − 1)ϕ) ,
+                                                                            
+
+                       cos ϕ sin(nϕ) = 12 sin((n + 1)ϕ) + sin((n − 1)ϕ) .
+                                                                            
+
+Therefore, if
+                                              ∞ h
+                                              X                                i
+                              C(ϕ) = ã0 +            ãn cos(nϕ) + b̃n sin(nϕ) ,
+                                              n=1
+then
+                                              ∞
+                                              X
+                                S ′ (ϕ) = A         [pn cos(nϕ) + qn sin(nϕ)] ,                   (62)
+                                              n=0
+where the coefficients (pn , qn ) are given explicitly by the shift relations:
+
+                                   p0 = 21 ã1 ,                                                  (63)
+                                   pn = 21 (ãn−1 + ãn+1 ) ,       n ≥ 1,                        (64)
+                                                             
+                                   qn = 21 b̃n−1 + b̃n+1 ,           n ≥ 1,                       (65)
+
+with the understanding that ã−1 = b̃−1 = 0.
+    Using (56)–(60), these become closed-form expressions in Bessel functions. In particular, since
+ã2m+1 = 0 and b̃2m = 0, we immediately obtain the selection rules:
+
+                                                        14
+   • pn is nonzero only for odd n (it depends on even ãn±1 ),
+
+   • qn is nonzero only for even n (it depends on odd b̃n±1 ).
+
+Thus S ′ (ϕ) contains odd cosine harmonics and even sine harmonics, consistent with the harmonic-
+shift interpretation.
+
+Example: leading harmonics
+Keeping the lowest harmonics explicitly:
+
+S(ϕ) = sin E0 J0 (A) + 2 sin E0 J2 (A) cos(2ϕ) + 2 cos E0 J1 (A) sin(ϕ) + 2 cos E0 J3 (A) sin(3ϕ) + · · · ,
+                                                                                                    (66)
+C(ϕ) = cos E0 J0 (A) + 2 cos E0 J2 (A) cos(2ϕ) − 2 sin E0 J1 (A) sin(ϕ) − 2 sin E0 J3 (A) sin(3ϕ) + · · · .
+                                                                                                    (67)
+
+Then
+
+S ′ (ϕ) = A cos ϕ C(ϕ)
+                                                                                               
+       = A [cos E0 J0 (A) cos ϕ] + A cos E0 J2 (A) cos 3ϕ + cos ϕ − A sin E0 J1 (A) sin 2ϕ + sin 0ϕ + · · · .
+                                                                                               (68)
+
+(The sin 0ϕ term vanishes identically.) This makes explicit how the forcing derivative introduces
+multiple harmonics even at low truncation order.
+
+Truncated Floquet construction (practical)
+In the periodic approximation ϕ(t) ≈ ωt, the variational equation can be written as
+
+                                            ż(t) = J(ωt) z(t),
+
+where J(·) is 2π-periodic and depends on S(ϕ) and S ′ (ϕ). A truncated Floquet model proceeds as
+follows:
+
+  1. Choose a truncation order N and approximate S(ϕ) and S ′ (ϕ) using the Fourier coefficients
+     above with n ≤ N .
+
+  2. Substitute these into the Jacobian entries (9)–(11).
+
+  3. Compute the monodromy matrix M = Φ(T ) numerically over one period T = 2π/ω by
+     integrating Φ̇ = J(t)Φ with Φ(0) = I.
+
+  4. Determine stability from ρ(M ); the boundary occurs when ρ(M ) = 1.
+
+    This truncated procedure is useful in two ways: (i) it provides an efficient computational method
+for extracting κc (ω) without integrating the full nonlinear system, and (ii) it allows analytical
+perturbation expansions in A (via Bessel coefficients) and in κ (via Magnus/Floquet expansions) if
+desired.
+
+Remark. Because the Fourier coefficients are explicit in Bessel functions, the truncation error
+can be bounded using standard asymptotics of Jn (A) (rapid decay for n ≫ A), which provides a
+principled selection of N for a desired accuracy.
+
+                                                    15
+A.8     Magnus Expansion for the Monodromy Matrix
+This subsection outlines how the truncated Floquet system described above can be further analyzed
+using the Magnus expansion, providing an analytic approximation to the monodromy matrix and
+hence to the symmetry-breaking threshold.
+
+Setup
+Recall the periodic linear system
+
+                               ż(t) = J(t) z(t),          J(t + T ) = J(t),                (69)
+
+with T = 2π/ω. The monodromy matrix is
+
+                                                M = Φ(T ),
+
+where Φ(t) satisfies
+                                    Φ̇(t) = J(t)Φ(t),         Φ(0) = I.
+   The Magnus theorem states that the solution can be written as
+                                                      
+                                    Φ(T ) = exp Ω(T ) ,                                     (70)
+
+where Ω(T ) is an infinite series of nested commutators:
+
+                              Ω(T ) = Ω1 (T ) + Ω2 (T ) + Ω3 (T ) + · · · ,                 (71)
+                                       Z T
+                             Ω1 (T ) =     J(t1 ) dt1 ,                                     (72)
+                                        0
+                                       1 T
+                                         Z        Z t1
+                             Ω2 (T ) =       dt1        dt2 [J(t1 ), J(t2 )],               (73)
+                                       2 0         0
+
+and higher terms involve deeper nested commutators.
+   The Floquet exponents are then given by the eigenvalues of Ω(T )/T .
+
+First-order approximation
+At leading order, the monodromy is approximated by the exponential of the average Jacobian:
+                                     Z T        
+                             M ≈ exp      J(t) dt = exp(T ⟨J⟩) ,                          (74)
+                                            0
+
+where                                                 Z T
+                                                  1
+                                         ⟨J⟩ :=             J(t) dt
+                                                  T    0
+is the time-averaged Jacobian.
+    Using the explicit Jacobian entries from Eq. (13), this gives
+
+                                       −ν⟨S(ϕ)⟩ ν(1 − ρ̄)⟨S ′ (ϕ)⟩
+                                                                 
+                               ⟨J⟩ =                                .
+                                        κ⟨W ′ (ρ)⟩        0
+
+
+
+
+                                                      16
+Since ⟨S ′ (ϕ)⟩ = 0 by periodicity, the averaged system reduces to
+                                                           
+                                                −ν⟨S(ϕ)⟩ 0
+                                        ⟨J⟩ =                 .                                           (75)
+                                                κ⟨W ′ (ρ)⟩ 0
+
+   This matrix is triangular, with eigenvalues
+
+                                         λ1 = −ν⟨S(ϕ)⟩,                   λ2 = 0.
+
+Thus, to first order in the Magnus expansion, the averaged system does not predict instability.
+This is expected: symmetry breaking arises from correlations between oscillatory components,
+which only appear at higher order.
+
+Second-order contribution and commutator structure
+The first nontrivial growth contribution arises from the second-order term Ω2 , which encodes the
+noncommutativity of J(t) at different times:
+
+                               [J(t1 ), J(t2 )] = J(t1 )J(t2 ) − J(t2 )J(t1 ).
+
+   Using the Jacobian structure
+                       
+              a(t) b(t)
+     J(t) =               , with             a(t) = −νS(ϕ(t)), b(t) = ν(1 − ρ)S ′ (ϕ(t)), c = κW ′ (ρ),
+               c     0
+
+one computes explicitly
+                                                                                           
+                    [J(t1 ), J(t2 )] =
+                                                      0         b(t1 )a(t2 ) − b(t2 )a(t1 ) .            (76)
+                                             c a(t1 ) − a(t2 )                0
+
+   Substituting into (73), the second-order contribution becomes
+                                                        
+                                                1 0 Ξ
+                                      Ω2 (T ) =            ,                                              (77)
+                                                2 Ψ 0
+
+where
+                                   Z T             Z t1
+                                                                                          
+                             Ξ=              dt1            dt2 b(t1 )a(t2 ) − b(t2 )a(t1 ) ,             (78)
+                                    0               0
+                                    Z T             Z t1
+                                                                               
+                             Ψ=c              dt1            dt2 a(t1 ) − a(t2 ) .                        (79)
+                                         0              0
+
+   Both Ξ and Ψ vanish if either b(t) or c vanishes identically. In particular:
+
+   • If κ = 0 then c = 0 and Ψ = 0,
+
+   • If forcing is removed then b(t) = 0 and Ξ = 0,
+
+showing explicitly that symmetry breaking requires both recursive time (κ ̸= 0) and oscillatory
+forcing.
+
+
+
+
+                                                                 17
+Implication for instability
+To second order, the effective generator becomes
+
+                                      Ω(T ) ≈ T ⟨J⟩ + Ω2 (T ).
+
+The eigenvalues of Ω(T )/T are approximately the eigenvalues of the matrix
+                                                     Ξ
+                                                      
+                                            −ν⟨S⟩ 2T
+                                      Λ≈      Ψ          .
+                                              2T     0
+
+   The eigenvalues satisfy
+                                                    ΞΨ
+                                      λ2 + ν⟨S⟩ λ −      = 0.
+                                                    4T 2
+   Thus a sufficient condition for a positive Lyapunov exponent is
+                                  ΞΨ                    ΞΨ
+                                       >0    and             ≳ ν 2 ⟨S⟩2 .                        (80)
+                                  4T 2                  4T 2
+   Because Ψ is proportional to c = κW ′ (ρ), this again yields the qualitative dependence
+
+                                 λmax ∝ κ × (forcing strength)/ω,
+
+consistent with the scaling arguments in the main text.
+
+Interpretation
+The Magnus expansion makes explicit what is only implicit in RMS or heuristic arguments:
+
+   • At first order, the system appears stable (triangular averaged Jacobian).
+
+   • Instability arises only through noncommutativity of the time-dependent Jacobian.
+
+   • This noncommutativity requires both oscillatory forcing (b(t)) and recursive time coupling
+     (c ̸= 0).
+
+    Thus the onset of symmetry breaking is mathematically tied to the emergence of nontrivial
+commutator structure in the time-ordered exponential, providing a principled analytic explanation
+for the phase-boundary phenomenon observed empirically.
+
+A.9    A commutator-vanishing lemma (no symmetry breaking without recursion
+       or time dependence)
+We record a simple lemma formalizing a key structural fact: the mechanism responsible for sym-
+metry breaking is absent whenever either (i) the recursive-time coupling is removed, or (ii) the
+forcing becomes time-independent. In both cases the variational flow reduces to a commuting (or
+effectively triangular) evolution, and no Floquet-type instability can arise from time-ordering.
+Lemma 1 (Commutator vanishing under κ = 0 or time-independent forcing). Consider the periodic
+linear system                                                
+                                                    a(t) b(t)
+                       ż(t) = J(t) z(t),  J(t) =               ,
+                                                      c    0
+where a(t), b(t) are scalar functions and c is a constant. Suppose one of the following holds:
+
+                                                   18
+  1. (No recursive time) c = 0,
+  2. (No time dependence in forcing) b(t) ≡ 0 for all t.
+Then the commutator [J(t1 ), J(t2 )] vanishes identically for all t1 , t2 , and hence all Magnus terms
+beyond first order vanish:                      Z          T
+                                             Ω(T ) =           J(t) dt.
+                                                       0
+In particular, the monodromy matrix reduces to
+                                             Z T        
+                                   M = exp        J(t) dt ,
+                                                       0
+
+and no instability can be generated purely by time-ordering effects.
+Proof. A direct computation gives
+                                                                                       
+                    [J(t1 ), J(t2 )] =
+                                                  0         b(t1 )a(t2 ) − b(t2 )a(t1 ) .
+                                         c a(t1 ) − a(t2 )                0
+If c = 0, the lower-left entry vanishes and the commutator becomes strictly upper triangular with
+only the (1, 2) entry potentially nonzero. But in this case J(t) itself is upper triangular for all t,
+and one checks immediately that
+                                                                   
+                                          a(t1 )a(t2 ) a(t1 )b(t2 )
+                         J(t1 )J(t2 ) =                               = J(t2 )J(t1 ),
+                                               0            0
+since scalar multiplication is commutative and 0 annihilates the lower block. Hence [J(t1 ), J(t2 )] =
+0.
+    If instead b(t) ≡ 0, then J(t) is lower triangular for all t and similarly
+                                                           
+                                             a(t1 )a(t2 ) 0
+                             J(t1 )J(t2 ) =                   = J(t2 )J(t1 ),
+                                               ca(t2 )    0
+so [J(t1 ), J(t2 )] = 0 again.
+     When the commutator vanishes identically,R the Magnus expansion truncates after the first term,
+                                                  T
+i.e. Ωk (T ) = 0 for all k ≥ 2, yielding Ω(T ) = 0 J(t) dt and M = exp(Ω(T )) as claimed.
+
+Interpretation for the recursive-time mechanism.                      In the variational system derived in the
+main text, the identifications are:
+          a(t) = −νS(ϕ(t)),        b(t) = ν(1 − ρ(t))S ′ (ϕ(t)),          c = κW ′ (ρ(t)) ≈ κW ′ (ρ̄).
+Thus, setting κ = 0 removes the δρ 7→ δϕ channel (c = 0), while removing time-dependent forcing
+makes S ′ (ϕ(t)) ≡ 0 and hence b(t) ≡ 0.
+    Lemma 1 shows that in either case the commutator structure driving higher-order Magnus/Floquet
+effects disappears. Therefore, the emergence of a symmetry-breaking phase boundary requires the
+simultaneous presence of:
+   • recursive time coupling (κ ̸= 0), and
+   • oscillatory forcing (nontrivial S ′ (ϕ(t))).
+This provides a compact mathematical explanation for the negative results observed when forcing
+is present but time is external, and for the transition observed when time becomes state-dependent.
+
+                                                       19
+

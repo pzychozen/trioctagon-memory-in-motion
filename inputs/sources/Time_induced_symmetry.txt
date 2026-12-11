@@ -1,0 +1,1122 @@
+Symmetry Preservation and Breakdown via Recursive Time in a
+                Minimal Dynamical System
+                        Hilmir Frı́mann Halldórsson & ChatGPT 5.2
+
+                                         January 22, 2026
+
+
+                                              Abstract
+       We investigate symmetry preservation and symmetry breaking in a deliberately minimal,
+  fully controlled dynamical system. A dimensionless interaction kernel is constructed with an-
+  alytically verifiable scaling properties, and the numerical pipeline is validated through conver-
+  gence studies to exclude discretization artifacts. Using a formal symmetry diagnostic based
+  on mirrored perturbations and a normalized gain metric, we demonstrate that the autonomous
+  system is strongly contracting and that symmetry is preserved under external periodic forcing,
+  strong nonlinear driving (including tangent-based forcing), and parameter feedback, provided
+  that time remains an external variable.
+       A qualitative change occurs only when the temporal phase is made state-dependent. Intro-
+  ducing a recursive time mechanism of the form ϕt = ωt + κ tan(ρt − ρ∗ ) produces structured
+  amplification of initially symmetric perturbations within bounded, deterministic dynamics. A
+  systematic scan over (κ, ω) reveals coherent amplification bands and a well-defined phase bound-
+  ary separating symmetry-preserving and symmetry-breaking regimes. This boundary is quan-
+  tified empirically by extracting a critical curve κc (ω) from thresholded gain levels and exhibits
+  consistent scaling behavior.
+       These results show that symmetry breaking in this system does not arise from nonlinearity,
+  forcing, or instability of the underlying structure, but from a specific architectural modification:
+  recursion in the temporal operator. More broadly, the study suggests a conceptual distinc-
+  tion between symmetry as a property of autonomous structure and symmetry breaking as a
+  consequence of state-dependent temporality.
+
+
+
+
+                                                   1
+1    Introduction
+Symmetry and stability are often treated as intertwined properties of dynamical systems: stable
+structures are expected to preserve symmetry, while symmetry breaking is typically associated
+with instability, noise, or external perturbation. This paper investigates that relationship in a
+deliberately minimal setting. We construct a dimensionless interaction kernel whose autonomous
+dynamics are strongly contracting and demonstrate that, across a wide range of perturbations and
+nonlinear forcings, symmetry is preserved rather than broken. Only when temporal evolution itself
+is made state-dependent does a structured symmetry-breaking regime emerge.
+    The methodological motivation is straightforward. Many claims of emergent structure in com-
+putational and theoretical models are undermined by numerical artifacts, unstable discretizations,
+or poorly controlled parameter regimes. To address this, we proceed in stages. First, we define a
+minimal kernel with analytically verifiable properties and validate the numerical machinery used to
+simulate it. Second, we show through systematic negative results that external forcing, nonlinear
+driving, and parameter drift are insufficient to induce symmetry breaking when the underlying
+dynamics are contracting. Finally, we introduce a recursive time mechanism in which the phase of
+temporal evolution is warped by the system state, and demonstrate that this modification alone is
+sufficient to generate structured amplification of initially symmetric perturbations.
+    The central empirical observation of this work is that symmetry breaking does not arise from
+complexity, noise, or nonlinearity per se, but from a specific architectural change: allowing the
+system state to influence the effective clock governing its evolution. When time becomes an operator
+coupled to state, the system develops resonance-like instability bands in parameter space. These
+bands can be quantified via a gain metric and summarized by a critical boundary curve κc (ω)
+separating symmetry-preserving and symmetry-breaking regimes.
+    The contributions of this paper are therefore fourfold:
+
+    • Construction of a minimal, dimensionless interaction kernel with analytically predictable
+      scaling properties.
+
+    • Validation of the numerical pipeline via convergence studies and invariant checks, ensuring
+      that subsequent phenomena are not numerical artifacts.
+
+    • Demonstration that symmetry is preserved under external periodic forcing, nonlinear driving
+      (including trigonometric and tangent-based forcing), and parameter drift when time remains
+      external to the system state.
+
+    • Identification of recursive time warping as a sufficient mechanism for symmetry breaking,
+      together with empirical extraction of a phase boundary κc (ω) characterizing the onset of
+      amplification.
+
+   Beyond the specific model studied here, the results suggest a more general principle: symmetry
+appears to be a property of autonomous structure, while symmetry breaking can emerge as a
+property of recursive temporality. The remainder of the paper develops this claim through explicit
+construction, controlled experimentation, and quantitative analysis.
+
+
+
+
+                                                 2
+2     Base Kernel Construction
+We begin by defining a minimal, dimensionless interaction kernel designed to be analytically trans-
+parent and numerically stable. The purpose of this kernel is not to model a specific physical system,
+but to serve as a controlled structural substrate on which symmetry, stability, and emergence can
+be tested without ambiguity.
+
+2.1    Kernel Definition
+We define the scalar interaction potential
+
+                                                      (1 − ρ) cos E
+                                      U (r, E, ρ) =                 ,                            (1)
+                                                            r
+where:
+
+    • r > 0 is a geometric scale parameter,
+
+    • E ∈ R is a phase-like variable,
+
+    • ρ ∈ [0, 1] is a structured asymmetry parameter.
+
+    All quantities are dimensionless. The form of Eq. (1) was chosen for three reasons:
+
+    1. It is analytically simple.
+
+    2. It exhibits nontrivial structure through phase dependence.
+
+    3. It possesses exact scaling behavior in r.
+
+   The parameter ρ modulates the effective coupling strength. In most experiments we use a
+baseline value ρ0 = 0.618, chosen as a fixed reference ratio, but the analysis itself does not depend
+on this specific numerical value.
+
+2.2    Analytic Structure
+The kernel has an explicit inverse dependence on scale:
+                                                       1
+                                                U (r) ∝ .                                        (2)
+                                                       r
+    Taking the radial derivative yields a force-like quantity
+
+                                                ∂U   (1 − ρ) cos E
+                                    F (r) = −      =               ,                             (3)
+                                                ∂r        r2
+which follows the exact scaling
+                                                    1
+                                              F (r) ∝  .                                         (4)
+                                                    r2
+   This analytic relationship provides a direct and testable invariant. In Section 3 we exploit this
+property to validate the numerical pipeline through convergence tests, ensuring that subsequent
+dynamical phenomena are not artifacts of discretization.
+
+
+
+
+                                                      3
+2.3    Role of the Kernel
+It is important to emphasize that Eq. (1) is not intended as a claim about physical interaction laws.
+Instead, it functions as a deliberately minimal structural object with the following properties:
+
+    • It is smooth and bounded in E.
+
+    • It contains a controllable symmetry parameter ρ.
+
+    • It exhibits exact analytic scaling in r.
+
+    • It supports both stable and unstable dynamical regimes depending on how time is introduced.
+
+    These properties make the kernel suitable as a testbed for distinguishing between:
+
+               structure-driven stability    versus       time-driven symmetry breaking.
+
+    All subsequent dynamical constructions in this paper are built directly upon this kernel.
+
+
+3     Numerical Validation and Convergence Study
+Before introducing any dynamical extensions, we verify that the numerical pipeline used throughout
+this work correctly reproduces known analytic properties of the base kernel. This step is essential:
+claims of emergent structure are only meaningful if the underlying numerics are demonstrably
+reliable.
+
+3.1    Analytic Reference
+From Section 2, the kernel is given by
+
+                                                      (1 − ρ) cos E
+                                      U (r, E, ρ) =                 ,
+                                                            r
+and the associated radial derivative satisfies the exact identity
+
+                                                 ∂U   (1 − ρ) cos E
+                                    F (r) = −       =               .                            (5)
+                                                 ∂r        r2
+   This relationship provides a closed-form reference against which numerical differentiation can
+be tested.
+
+3.2    Finite-Difference Approximations
+We approximate the derivative F (r) numerically using two standard schemes on a uniform grid in
+r:
+
+    • A second-order accurate centered difference (via a three-point stencil),
+
+    • A fourth-order accurate centered difference (via a five-point stencil).
+
+    Let h denote the grid spacing. For each resolution, we compute the numerical approximation
+Fh (r) and compare it to the analytic reference F (r).
+
+
+                                                      4
+3.3   Error Metrics
+To quantify accuracy, we compute the relative error
+                                                Fh (r) − F (r)
+                                       ε(r) =                  ,
+                                                     F (r)
+and report two aggregate statistics over the interior of the domain:
+    • Root-mean-square error:                          p
+                                           εRMS =       ⟨ε(r)2 ⟩,
+
+    • Maximum absolute error:
+                                           εmax = max |ε(r)|.
+                                                        r
+
+   Boundary points are excluded to avoid stencil artifacts and to isolate the asymptotic convergence
+behavior.
+
+3.4   Convergence Results
+We performed a resolution sweep over progressively refined grids and measured the scaling of the
+error with respect to the grid spacing h. On log–log axes, the error behaves as
+
+                                           ε(h) ∼ Chp ,
+
+where p is the observed order of convergence.
+   Linear regression on the log–log data yields:
+    • Second-order scheme: p ≈ 1.9,
+
+    • Fourth-order scheme: p ≈ 3.7.
+    These values are consistent with the theoretical orders of accuracy and confirm that the numer-
+ical differentiation behaves as expected.
+
+3.5   Implications for Subsequent Experiments
+This convergence study establishes that:
+    • The numerical discretization is stable under refinement,
+
+    • The observed scaling laws are not artifacts of implementation,
+
+    • The simulation framework can reliably distinguish genuine structural effects from numerical
+      error.
+   All subsequent dynamical experiments in this paper are therefore grounded in a validated nu-
+merical pipeline rather than heuristic or unverified computation.
+
+
+4     Dynamical System Definition
+We now define the discrete-time dynamical system built on top of the base kernel introduced in Sec-
+tion 2. The purpose of this system is to provide a controlled setting in which symmetry preservation
+and symmetry breaking can be tested under increasingly structured temporal mechanisms.
+
+                                                   5
+4.1   State Variables
+The system evolves in discrete time t ∈ N and is described by the state variables:
+   • Et ∈ R: a phase-like variable,
+   • ρt ∈ [0, 1]: an asymmetry parameter,
+   • vt ∈ R: an auxiliary velocity variable used to implement damped dynamics in E.
+   The radial scale parameter r > 0 is treated as fixed throughout the experiments reported here.
+
+4.2   Stabilizing Phase Dynamics
+The evolution of Et is defined as a damped gradient descent on the negative kernel potential with
+respect to E. From Eq. (2), the partial derivative of U with respect to E is
+                                     ∂U    (1 − ρ) sin E
+                                        =−               .
+                                     ∂E          r
+   We therefore define the update rule
+                                                 (1 − ρt ) sin Et
+                                   vt+1 = γvt − η                 ,                             (6)
+                                                       r
+                                   Et+1 = Et + vt+1 ,                                           (7)
+where:
+   • η > 0 is a step-size parameter,
+   • γ ∈ (0, 1) is a damping coefficient.
+   For the parameter ranges used in this work, this update defines a strongly contracting dynamics
+in E, with trajectories converging rapidly toward a stable fixed point near E = 0 (mod 2π).
+
+4.3   Baseline Asymmetry Dynamics
+In the baseline (autonomous) system, the asymmetry parameter is held fixed:
+                                            ρt+1 = ρt = ρ0 ,
+with ρ0 = 0.618 used as a reference value in all experiments unless stated otherwise.
+   This choice isolates the intrinsic stability properties of the E-dynamics and ensures that any
+observed symmetry breaking in later sections cannot be attributed to uncontrolled drift in ρ.
+
+4.4   Interpretation of the Autonomous System
+Equations (6)–(7) define a minimal stabilized dynamical system with the following properties:
+   • It is smooth and deterministic.
+   • It exhibits strong contraction under small perturbations.
+   • It preserves symmetry under mirrored initial conditions.
+   These properties are verified explicitly in the next section using a symmetry–separation di-
+agnostic. Importantly, this baseline system provides a stringent control: any later emergence of
+symmetry breaking must arise from structural modifications to the temporal dynamics rather than
+from instability of the underlying kernel.
+
+                                                   6
+5     Symmetry Diagnostic
+To distinguish between genuine structural instability and mere transient fluctuations, we introduce
+a quantitative diagnostic for symmetry preservation and symmetry breaking. This diagnostic is
+used consistently throughout all experiments in this work.
+
+5.1   Mirrored Initial Conditions
+We consider pairs of trajectories initialized with symmetric perturbations around a reference state.
+Specifically, for a chosen state variable xt (either Et or ρt depending on the experiment), we define
+two initial conditions:
+                                     (+)                 (−)
+                                   x0 = x0 + δ,        x0 = x0 − δ,                               (8)
+with δ ≪ 1 a small perturbation amplitude. In all experiments reported here, we use δ = 10−6 .
+    This construction ensures that any divergence between the two trajectories arises from the
+intrinsic dynamics of the system rather than from asymmetric initial conditions.
+
+5.2   Separation Function
+We define the instantaneous symmetry separation as
+
+                                    D(t) = x(+) (t) − x(−) (t) .                                 (9)
+
+    This quantity has a direct interpretation:
+
+    • If D(t) decays toward zero, the system is contracting and symmetry is preserved.
+
+    • If D(t) remains bounded near 2δ, the system is neutrally stable.
+
+    • If D(t) grows significantly beyond 2δ, the system exhibits amplification of perturbations and
+      symmetry is broken.
+
+5.3   Gain Metric
+To summarize the behavior over an entire trajectory, we define a dimensionless gain metric:
+
+                                                 maxt D(t)
+                                          G=               .                                    (10)
+                                                    2δ
+    This provides a normalized measure of amplification:
+
+    • G ≈ 1: symmetry preserved (contracting or marginal dynamics),
+
+    • G ≫ 1: symmetry broken (perturbations amplified),
+
+    • G < 1: strongly contracting dynamics.
+
+   Because G is dimensionless and normalized by the initial perturbation, it allows for meaningful
+comparison across different parameter regimes and experiments.
+
+
+
+
+                                                   7
+5.4   Interpretational Role
+The diagnostic defined by Eqs. (9)–(10) plays a central methodological role in this work. All claims
+of symmetry preservation or symmetry breaking are grounded in this observable rather than in
+qualitative inspection of trajectories.
+    In particular:
+
+    • Sections 6–7 use this diagnostic to demonstrate that external forcing and nonlinear drives do
+      not produce symmetry breaking.
+
+    • Section 8 uses the same diagnostic to show that recursive time warping produces structured
+      regions where G ≫ 1.
+
+    • Section 9 extracts the phase boundary κc (ω) using thresholded values of G.
+
+   This consistency ensures that symmetry breaking is treated as a measurable dynamical property
+rather than an interpretive judgment.
+
+
+6     Negative Results: Forcing Does Not Break Symmetry
+Before introducing recursive time warping, we tested whether symmetry breaking could be induced
+by progressively more complex forms of forcing while preserving the stabilizing structure of the
+underlying dynamics. These experiments are methodologically important: they establish that
+symmetry breaking does not arise from nonlinearity, external time dependence, or parameter drift
+alone.
+   All experiments in this section are evaluated using the symmetry diagnostic defined in Section 5.
+
+6.1   External Sinusoidal Forcing
+We first considered externally driven phase dynamics of the form
+
+                                       Et = E0 + A sin(ωt),                                    (11)
+
+while keeping ρt = ρ0 fixed.
+    Across wide sweeps of amplitude A and frequency ω, the separation metric D(t) consistently
+decayed toward zero or remained bounded near its initial value. The corresponding gain values
+satisfied
+                                            G≈1
+throughout the tested parameter ranges. No regime exhibited sustained amplification.
+    This demonstrates that external periodic forcing, even when continuous and nonlinear in time,
+is insufficient to break symmetry when time remains external to the system state.
+
+
+
+
+                                                 8
+6.2   Nonlinear Forcing Functions
+We next replaced sinusoidal forcing with increasingly nonlinear time-dependent drives, including
+                                       Et = E0 + A tan(ωt),                                    (12)
+                                       Et = E0 + A cos(ωt),                                    (13)
+                                       Et = E0 + Af (ωt),                                      (14)
+for a variety of bounded nonlinear functions f .
+    To prevent purely numerical divergence, tangent-based drives were capped to finite ranges while
+preserving their steep local gradients. Despite this, the behavior remained qualitatively unchanged:
+mirrored trajectories either converged or remained neutrally separated, with no sustained growth
+in D(t).
+
+6.3   Coupled Parameter Drift Without Time Recursion
+We also explored dynamical updates of the asymmetry parameter ρt driven by functions of Et ,
+while keeping time external. For example:
+                                       ρt+1 = ρt + ν sin(Et ),                                 (15)
+and related variants using cos(Et ) or other smooth functions.
+   These couplings introduced feedback and nonlinearity into the system, yet still failed to produce
+symmetry breaking. In all cases, the gain metric remained bounded with
+                                              G ≈ 1.
+
+6.4   Summary of Negative Results
+The experiments in this section establish three important facts:
+
+    • External periodic forcing does not induce symmetry breaking.
+    • Strong nonlinearity in the forcing function (including tangent-based drives) does not induce
+      symmetry breaking.
+    • Coupling parameters to state variables does not induce symmetry breaking as long as time
+      remains an external variable.
+
+    These negative results substantially constrain the mechanism responsible for the emergence
+observed later. They imply that neither forcing, nor nonlinearity, nor feedback alone is sufficient.
+Instead, symmetry breaking appears only when the structure of time itself is modified to become
+state-dependent.
+    This conclusion motivates the introduction of recursive time warping in the next section.
+
+
+7     Recursive Time Model (Core Mechanism)
+The results of Section 6 establish that neither forcing, nonlinearity, nor feedback alone are suffi-
+cient to induce symmetry breaking. We therefore introduce a qualitatively different modification:
+recursive time, in which the effective phase of temporal evolution depends explicitly on the system
+state.
+    This constitutes the central structural mechanism studied in this work.
+
+                                                 9
+7.1   State-Dependent Phase Warp
+Rather than prescribing the phase as an external function of time, we define a warped phase variable
+
+                                       ϕt = ωt + κ tan(ρt − ρ∗ ),                                    (16)
+
+where:
+
+   • ω is the base angular frequency,
+
+   • κ is the warp strength parameter,
+
+   • ρt is the current system state,
+
+   • ρ∗ is a reference value (taken as ρ∗ = ρ0 in all experiments).
+
+    The tangent function is chosen deliberately. Unlike smooth bounded functions, tan(x) possesses
+regions of extreme local sensitivity, such that small changes in ρt can produce disproportionately
+large phase shifts when ρt approaches critical regions. This provides a minimal mechanism for
+allowing the state to strongly influence the effective clock without directly injecting instability into
+the base dynamics.
+
+7.2   Recursive Time-Driven Dynamics
+The warped phase ϕt is then used to define the driven phase variable
+
+                                         Et = E0 + A sin(ϕt ),                                       (17)
+
+with fixed amplitude A and baseline offset E0 .
+   The asymmetry parameter ρt evolves according to the update rule
+                                                                 
+                              ρt+1 = clip ρt + ν(1 − ρt ) sin(Et ) ,                                 (18)
+
+where ν > 0 is a coupling strength and clip(·) constrains ρt to the interval [0, 1].
+   Equations (16)–(18) together define a closed dynamical system in which:
+
+   • the state ρt influences the phase ϕt ,
+
+   • the phase ϕt determines the effective drive Et ,
+
+   • the drive Et updates the state ρt+1 .
+
+    This feedback loop makes the system fundamentally different from all models studied in Sec-
+tion 6: time is no longer external, but becomes a state-dependent operator.
+
+7.3   Conceptual Interpretation
+The introduction of Eq. (16) changes the architecture of the system in a minimal yet profound
+way. Rather than injecting noise or destabilizing the underlying dynamics, the system remains
+deterministic and bounded. However, the temporal coordinate itself is now modulated by the
+system state.
+    As a result, two trajectories initialized with arbitrarily small differences in ρ0 experience slightly
+different effective clocks. When the warp term κ tan(ρt − ρ∗ ) becomes sufficiently strong, this
+
+                                                   10
+difference in temporal evolution can accumulate, leading to measurable divergence even when the
+underlying update rules remain smooth and bounded.
+    This mechanism provides a concrete realization of the idea that symmetry breaking can arise
+not from instability of the structure itself, but from recursion in the temporal operator governing
+its evolution.
+
+7.4   Boundedness and Numerical Stability
+To ensure that observed amplification is not a trivial artifact of divergence, the tangent warp is
+bounded in implementation such that
+
+                                      | tan(ρt − ρ∗ )| ≤ tanmax ,
+
+with tanmax = 20 in all reported experiments.
+    This preserves the steep local sensitivity of the tangent while preventing uncontrolled numerical
+blow-up. Importantly, amplification is observed only within specific regions of parameter space and
+not generically, indicating that the effect is structured rather than pathological.
+    The consequences of this recursive time mechanism are explored quantitatively in the next
+section through systematic parameter scans and boundary extraction.
+
+
+8     Boundary Extraction and Phase Diagram
+To characterize the onset of symmetry breaking under recursive time warping, we systematically
+scanned the parameter space defined by the phase–warp strength κ and the base angular frequency
+ω. For each pair (κ, ω), we evaluated whether initially symmetric perturbations were amplified or
+contracted under the driven dynamics.
+
+8.1   Definition of the Gain Metric
+For each parameter pair (κ, ω), we initialized two trajectories with slightly perturbed initial condi-
+tions:
+                                  (+)                 (−)
+                                 ρ0 = ρ0 + δ,        ρ0 = ρ0 − δ,
+with δ = 10−6 and ρ0 = 0.618.
+   We then defined the symmetry–separation gain as
+
+                                             maxt ρ(+) (t) − ρ(−) (t)
+                                 G(κ, ω) =                            .
+                                                       2δ
+    This metric provides a dimensionless measure of whether perturbations contract or amplify:
+
+    • G ≈ 1: symmetry preserved (contracting or neutral dynamics),
+
+    • G ≫ 1: symmetry broken (amplification of perturbations).
+
+
+
+
+                                                  11
+8.2   Parameter Sweep
+We evaluated G(κ, ω) over a two–dimensional grid
+                                   κ ∈ [1.5, 6.0],            ω ∈ [0.03, 0.2],
+using fixed parameters A = 1.0, ν = 0.08, and a simulation horizon of T = 12,000 steps. The
+tangent warp was capped at | tan(x)| ≤ 20 to prevent purely numerical divergence while preserving
+the steep sensitivity of the warp.
+    The resulting gain landscape exhibited structured regions of strong amplification, separated by
+wide domains of contraction.
+
+8.3   Critical Boundary Extraction
+To summarize the transition between symmetry–preserving and symmetry–breaking regimes, we
+extracted a critical boundary curve κc (ω) as follows.
+   For a chosen gain threshold Gthr , we define
+                                  κc (ω) = min {κ : G(κ, ω) ≥ Gthr } .
+   We computed this boundary for three thresholds:
+                                          Gthr ∈ {10, 30, 100},
+corresponding to weak, moderate, and strong amplification regimes.
+    Figure ?? shows the resulting boundary curves. These curves exhibit a smooth, monotonic
+structure: higher driving frequencies ω require larger warp strengths κ to induce amplification.
+
+8.4   Empirical Scaling Law
+Fitting the extracted boundary points with a power-law model
+                                                    κc (ω) ≈ C ω α
+yields the following empirical relations (on the sampled grid):
+
+
+                      κc (ω) ≈ 7.45 ω 0.329 ,                                     (G ≥ 10),      (19)
+                                        0.418
+                      κc (ω) ≈ 9.11 ω           ,                                 (G ≥ 30),      (20)
+                                        0.431
+                      κc (ω) ≈ 9.45 ω           ,                                (G ≥ 100).      (21)
+   Although these fits are empirical and limited by finite grid resolution, they demonstrate that
+the symmetry–breaking boundary is not arbitrary but follows a coherent scaling structure.
+
+8.5   Interpretation of the Phase Boundary
+The existence of a structured boundary κc (ω) implies that symmetry breaking in this system is
+not the result of generic instability, noise, or numerical artifact. Instead, it emerges only when the
+recursive temporal warp exceeds a well-defined threshold relative to the external time scale.
+    Below this boundary, the system remains contracting and symmetry preserving despite nonlinear
+feedback. Above it, initially negligible asymmetries can be amplified by several orders of magnitude.
+The transition thus defines a genuine phase-like separation between two qualitatively different
+dynamical regimes.
+    This boundary constitutes the central quantitative object extracted from the present study.
+
+                                                         12
+9     Results
+We now present the empirical behavior of the recursive time model introduced in Section 7. All
+results in this section are evaluated using the symmetry diagnostic defined in Section 5, with
+amplification quantified by the gain metric
+
+                                            maxt |ρ(+) (t) − ρ(−) (t)|
+                                G(κ, ω) =                              .
+                                                       2δ
+
+9.1   Gain Landscape in (κ, ω) Space
+We performed a two-dimensional parameter sweep over warp strength κ and base frequency ω,
+evaluating the gain G(κ, ω) on a uniform grid within the ranges:
+
+                                 κ ∈ [1.5, 6.0],        ω ∈ [0.03, 0.2].
+
+   Figure 1 shows the resulting gain heatmap (log-scaled). Several features are immediately ap-
+parent:
+
+    • A broad region of parameter space exhibits G ≈ 1, corresponding to symmetry-preserving
+      dynamics.
+
+    • A curved ridge of high gain emerges, along which G increases rapidly.
+
+    • Beyond this ridge, isolated pockets of strong amplification appear, indicating structured
+      resonance-like behavior rather than uniform instability.
+
+   Importantly, the amplification region is neither random nor ubiquitous. Instead, it occupies a
+coherent subset of parameter space, suggesting that symmetry breaking arises from a structured
+dynamical mechanism rather than from generic numerical instability.
+
+9.2   Representative Separation Dynamics
+To illustrate the nature of the amplification, we examine representative trajectories drawn from the
+high-gain region of the parameter scan. Figure 2 shows the separation function
+
+                                     D(t) = |ρ(+) (t) − ρ(−) (t)|
+
+for parameters near the maximal gain observed in the scan.
+    The separation exhibits a characteristic pattern:
+
+    • An initial phase of near-contraction, where D(t) remains close to 2δ,
+
+    • A sharp burst of amplification, where D(t) grows by several orders of magnitude,
+
+    • A subsequent decay or saturation due to boundedness of the dynamics.
+
+    This behavior differs qualitatively from simple exponential divergence or numerical blow-up.
+Amplification occurs transiently and in structured bursts, consistent with the interpretation of a
+resonance-like mechanism induced by recursive time warping.
+
+
+
+
+                                                   13
+Figure 1: Log-scaled gain heatmap G(κ, ω) for the recursive time model. Bright regions correspond
+to strong amplification of initially symmetric perturbations.
+
+9.3   Quantitative Amplification
+At the strongest amplification observed within the refined scan, gains on the order of
+                                             G ∼ 103
+were recorded. For δ = 10−6 , this corresponds to a maximum absolute separation of approximately
+                                       max |∆ρ(t)| ∼ 10−3 ,
+                                         t
+
+representing a three-order-of-magnitude amplification of an initially imperceptible asymmetry.
+   Crucially, this amplification arises in a system that is otherwise strongly contracting under au-
+tonomous dynamics (Sections 4–6). The effect therefore cannot be attributed to baseline instability,
+but instead to the recursive structure introduced into the temporal evolution.
+
+9.4   Emergence of a Phase Boundary
+The existence of a coherent amplification ridge in Fig. 1 motivates the extraction of a phase-
+like boundary between symmetry-preserving and symmetry-breaking regimes. This boundary is
+quantified in Section 9 via the critical curve κc (ω), obtained by thresholding the gain metric at
+multiple levels.
+    The key empirical observation is that symmetry breaking is not distributed arbitrarily in param-
+eter space. Instead, it emerges only when the recursive time warp exceeds a well-defined threshold
+relative to the base temporal frequency. This structure strongly supports the interpretation that
+symmetry breaking is a consequence of temporal recursion rather than of forcing magnitude or
+nonlinearity alone.
+
+                                                14
+Figure 2: Representative separation trajectory D(t) (log scale) for parameters in the high-gain
+regime. Initial perturbations of size 2δ = 2 × 10−6 are transiently amplified to the 10−3 scale.
+
+
+10      Conclusion
+This work set out to distinguish rigorously between symmetry breaking arising from numerical
+instability, nonlinearity, or forcing, and symmetry breaking arising from genuine structural mod-
+ification of a dynamical system. To that end, we constructed a deliberately minimal interaction
+kernel, validated the numerical pipeline against analytic invariants, and progressively explored in-
+creasingly complex dynamical extensions under controlled conditions.
+     The central empirical results can be summarized succinctly:
+
+     • The autonomous stabilized system is strongly contracting and preserves symmetry under
+       mirrored perturbations.
+
+     • External periodic forcing does not induce symmetry breaking.
+
+     • Strong nonlinear forcing, including tangent-based drives, does not induce symmetry breaking.
+
+     • Feedback and parameter drift do not induce symmetry breaking so long as time remains an
+       external variable.
+
+     • Symmetry breaking emerges only when the temporal phase itself becomes state-dependent
+       via recursive time warping.
+
+
+
+                                                 15
+     Introducing a state-dependent phase warp,
+
+                                      ϕt = ωt + κ tan(ρt − ρ∗ ),
+
+produces structured amplification of initially symmetric perturbations in bounded, deterministic
+dynamics. This amplification is neither ubiquitous nor random; instead, it occurs within coherent
+regions of parameter space and admits a well-defined phase boundary characterized by the critical
+curve κc (ω).
+    The existence of this boundary demonstrates that symmetry breaking in this system is not
+a consequence of instability in the underlying structure, but rather a consequence of modifying
+the architecture of time itself. When time becomes a state-dependent operator, trajectories that
+would otherwise remain symmetric experience divergent temporal evolution, leading to measurable
+separation even under otherwise contracting dynamics.
+    Beyond the specific model studied here, these results suggest a broader conceptual distinction:
+symmetry appears to be an intrinsic property of autonomous structure, while symmetry breaking
+may arise as a property of recursive temporality. This reframing provides a novel lens through
+which emergence, instability, and structural differentiation may be studied in minimal systems.
+    Future work will focus on developing a continuous-time formulation of the model, removing
+artificial clipping constraints, deriving analytic approximations to the critical boundary κc (ω), and
+exploring whether similar mechanisms arise in higher-dimensional or physically grounded dynamical
+systems.
+
+
+11      Discussion
+The results presented in this work suggest a distinction that is not commonly emphasized in the
+study of dynamical systems: the difference between instability of structure and instability of tempo-
+rality. In the present model, symmetry is preserved across a wide range of nonlinearities, forcings,
+and feedback mechanisms as long as time remains an external, fixed parameter. Symmetry breaking
+emerges only when the effective temporal phase becomes a function of the system state itself.
+    This observation motivates a conceptual reframing. The underlying interaction kernel and
+baseline dynamics are not fragile; on the contrary, they are strongly contracting and robust to
+perturbation. The emergence of asymmetry therefore cannot be attributed to structural instability.
+Instead, it appears to arise from a mismatch in how different trajectories experience time.
+
+11.1     Recursive Time as a Structural Mechanism
+The recursive time mechanism introduced in Section 7 does not inject noise, randomness, or un-
+bounded instability. The system remains deterministic and bounded. Yet, two trajectories initial-
+ized with infinitesimally different states experience slightly different effective clocks through the
+state-dependent phase
+                                      ϕt = ωt + κ tan(ρt − ρ∗ ).
+    This produces a subtle but accumulating divergence: not because the equations are chaotic in
+the usual sense, but because the temporal coordinate itself becomes trajectory-dependent. In this
+view, symmetry breaking does not arise because the system’s geometry fails, but because different
+parts of the system cease to agree on the passage of time.
+    This suggests that recursive time warping acts as a structural amplifier: it does not generate
+instability everywhere, but selectively produces resonance-like amplification in specific regions of
+parameter space.
+
+                                                 16
+11.2    Distinction from Chaos and Numerical Instability
+It is important to emphasize that the observed amplification does not resemble classical chaotic
+divergence. The gain landscape is highly structured rather than globally unstable, and amplification
+occurs in bursts rather than as sustained exponential divergence. Moreover, the effect vanishes when
+the recursive time coupling is removed, even if strong nonlinear forcing remains.
+    This sharply distinguishes the phenomenon from:
+   • numerical instability,
+   • discretization artifacts,
+   • generic sensitivity to initial conditions,
+   • or uncontrolled chaotic dynamics.
+   Instead, the behavior is better described as a form of geometric phase sensitivity induced by
+recursive temporality.
+
+11.3    Symmetry as a Property of Autonomous Structure
+A consistent pattern across all experiments is that symmetry appears to be a stable property
+of autonomous structure. When the kernel and its dynamics are allowed to evolve under fixed
+temporal rules, symmetry is preserved even under strong nonlinear transformations. This suggests
+that symmetry is not fragile by default; rather, it is a robust attractor of structured systems.
+    From this perspective, symmetry breaking is not the default outcome of complexity. Instead,
+it requires a specific architectural mechanism capable of destabilizing temporal coherence between
+trajectories.
+
+11.4    Symmetry Breaking as Temporal Differentiation
+The recursive time model provides a concrete realization of symmetry breaking as a consequence
+of temporal differentiation. Two nearly identical states do not diverge because the equations push
+them apart, but because their effective clocks gradually desynchronize. Once temporal misalign-
+ment becomes sufficiently large, otherwise smooth dynamics produce macroscopic separation.
+    This interpretation suggests a general mechanism for emergence: differentiation may arise not
+from instability of form, but from instability of synchronization in the temporal operator governing
+that form.
+    While this work remains intentionally abstract and minimal, the mechanism identified here
+may have relevance beyond the specific model studied. Systems in which internal state modulates
+effective timing or phase—whether biological, computational, or physical—may naturally admit
+similar structured regimes of differentiation without requiring noise or chaos.
+
+11.5    Scope and Caution
+The present study does not claim physical realism for the specific kernel or update rules used. The
+value of the model lies in its minimality and controllability: it demonstrates that recursive time
+alone is sufficient to induce structured symmetry breaking in an otherwise stable system.
+    Any broader interpretation should therefore be understood as conceptual rather than empirical.
+Nevertheless, identifying a concrete, reproducible mechanism by which time-structure alone can
+generate differentiation offers a potentially useful lens for future investigations into emergence and
+structure formation.
+
+                                                  17
+12     Conceptual Relation to Time and Phase in Physics
+The present work is not intended as a physical theory of spacetime, quantum fields, or gravitation.
+However, the mechanisms identified here—particularly state-dependent phase evolution and the
+emergence of structured symmetry-breaking boundaries—bear nontrivial structural similarities to
+established features of modern physics. These connections are conceptual and mathematical rather
+than empirical, but they are sufficiently precise to warrant discussion.
+
+12.1    Internal Phase as an Endogenous Clock
+In the recursive framework explored here, the central modification responsible for symmetry break-
+ing is the introduction of a state-dependent phase:
+
+                                         ϕt = ωt + κW (ρt ),
+
+such that trajectories experience different effective clocks depending on their internal state.
+   This idea has a clear structural analogue in both relativity and quantum theory. In relativity,
+the experienced time of a system (proper time) depends on its state:
+                                      p
+                             dτ = dt 1 − v 2 /c2 (special relativity),
+                                  p
+                          dτ = dt 1 − 2GM/(rc2 ) (general relativity).
+Here, time evolution is not absolute but becomes dependent on velocity or gravitational potential.
+The key conceptual similarity is not quantitative, but architectural: time becomes state-dependent.
+   Likewise, in quantum theory, temporal evolution is fundamentally encoded in phase. The
+Schrödinger evolution
+                                        ψ(t) = e−iEt/ℏ ψ(0)
+shows that time enters only through phase accumulation. In nonlinear quantum systems (e.g.
+nonlinear Schrödinger equations, self-interacting fields, nonlinear optics), the phase evolution rate
+itself can depend on the system amplitude:
+
+                                           ϕ̇ = ω + g|ψ|2 ,
+
+which is structurally similar to the recursive phase law studied here.
+
+12.2    Recursive Phase and Internal Velocity
+In prior work on recursive geometric dynamics, we introduced the concept of an internal phase
+coordinate θn evolving under coupled forward and backward update maps T+ and T− , together
+with a recursive velocity
+                                                dθ
+                                         vrec =     ,
+                                                dn
+which measures not spatial motion but the intrinsic rate of phase realignment. Finite vrec cor-
+responds to continuous evolution, while the limit vrec → ∞ corresponds to instantaneous phase
+transitions or “phase snaps,” interpreted as pre-quantum transitions in a purely geometric sense.
+    The recursive-time mechanism studied in the present work can be viewed as a concrete realiza-
+tion of this abstract structure: when the state-dependent phase warp becomes sufficiently strong,
+trajectories undergo abrupt divergence in effective temporal evolution, producing burst-like ampli-
+fication rather than smooth chaotic separation. This is closely aligned with the previously identified
+instantaneous recursion regime. :contentReference[oaicite:0]index=0
+
+                                                 18
+12.3    Phase Boundaries and Symmetry Breaking
+A second structural parallel appears in the emergence of sharp phase boundaries. In the present
+work, symmetry breaking does not occur gradually as parameters are tuned, but instead appears
+beyond a critical curve κc (ω).
+   An analogous phenomenon was observed in the Recursive Spectral Branching (RSB) engine,
+where a control parameter α produced a strict boundary:
+
+                      α=0      reversible regime,        α>0   collapse regime.
+
+The system exhibited no intermediate regime: perfect symmetry yielded exploratory dynamics,
+while any deviation produced immediate collapse. This was interpreted as a genuine symmetry-
+breaking phase transition rather than a smooth deformation. :contentReference[oaicite:1]index=1
+   The correspondence is again structural rather than physical: both systems exhibit
+
+   • a symmetry-preserving manifold,
+
+   • a symmetry-breaking regime,
+
+   • and a sharp boundary separating them.
+
+12.4    Symmetry Breaking as Temporal Differentiation
+Taken together, these results support a consistent interpretation across multiple independent recur-
+sive systems: symmetry breaking does not arise primarily from instability of equations, but from
+loss of temporal coherence.
+    In the present model, trajectories diverge not because the update rule becomes chaotic, but
+because each trajectory experiences a slightly different clock. This closely mirrors the conceptual
+role of time dilation in relativity (loss of synchronization between clocks) and phase decoherence in
+quantum systems (loss of phase alignment between components).
+    This motivates a cautious but meaningful conceptual statement:
+
+       Symmetry appears to be a stable property of autonomous structure, while symmetry
+       breaking arises naturally when time or phase becomes state-dependent.
+
+12.5    Scope and Limitations
+We emphasize that these connections are structural and conceptual. No claim is made that the
+present model reproduces known physical laws, predicts physical constants, or provides a quanti-
+tative description of spacetime or quantum fields.
+    The value of the connection lies instead in the identification of a shared architectural feature
+across disparate domains: when time becomes an internal operator rather than an external parame-
+ter, structured differentiation emerges even in otherwise stable systems. This suggests that recursive
+temporality may be a useful abstraction for exploring emergence across mathematics, computation,
+and theoretical physics.
+
+
+
+
+                                                    19
+13     Formalizing the Time-Dilation Analogy
+This section formalizes a precise mathematical analogy between (i) state-dependent phase evolu-
+tion in our recursive-time model and (ii) time reparameterization (“time dilation”) in established
+physics. The goal is not to claim physical equivalence, but to show that both frameworks share the
+same underlying operator structure: the rate at which an internal clock advances depends on the
+system state.
+
+13.1    Time Reparameterization as a State-Dependent Clock
+Let t denote an external (coordinate) time parameter and let τ denote an internal time parameter
+(an endogenous clock). A general state-dependent time reparameterization can be written as
+
+                                           dτ         
+                                              = α X(t) ,                                      (22)
+                                           dt
+where X(t) is the system state and α(·) > 0 is a dilation factor. Integrating,
+                                                     Z t
+                                                                    
+                                   τ (t) = τ (0) +            α X(s) ds.                      (23)
+                                                      0
+
+   This is the abstract form of “time dilation” in relativity: α is determined by state variables
+such as velocity or gravitational potential. For example,
+                                      r
+                                dτ           v2
+                                   = 1 − 2 (special relativity),                             (24)
+                                dt           c
+and in a simple Schwarzschild setting,
+                              r
+                        dτ           2GM
+                           = 1−               (gravitational time dilation).                  (25)
+                        dt             rc2
+    The structural content of Eqs. (24)–(25) is exactly Eq. (22): τ advances at a state-dependent
+rate.
+
+13.2    Phase Accumulation on an Internal Clock
+In many physical theories (including quantum and wave systems), dynamics are naturally expressed
+via phase accumulation. If phase advances with respect to internal time τ ,
+
+                                       ϕ(t) = ϕ(0) + Ω τ (t),                                 (26)
+
+then substitution of Eq. (23) yields
+                                                      Z t
+                                                                    
+                                  ϕ(t) = ϕ(0) + Ω             α X(s) ds.                      (27)
+                                                          0
+
+Thus, state-dependent time dilation is equivalent to a state-dependent phase velocity in coordinate
+time:
+                                         dϕ              
+                                            = Ω α X(t) .                                       (28)
+                                         dt
+
+
+
+                                                     20
+13.3      Mapping to the Recursive-Time Phase Warp
+Our recursive-time mechanism may be written (in one of its minimal forms) as a state-dependent
+phase advance,
+                               ϕt+1 = ϕt + ω ∆t + κ W (ρt ),                              (29)
+with ρt a state variable and W a warp function.
+   Define an effective discrete dilation factor by grouping terms:
+                                                  h      κ         i
+                                ϕt+1 − ϕt = ω ∆t 1 +        W (ρt ) .                         (30)
+                                                       ω ∆t
+This motivates the identification
+                                                   κ
+                                       αt ≡ 1 +        W (ρt ),                               (31)
+                                                  ω ∆t
+so that
+                                        ϕt+1 − ϕt = ω ∆t αt .                                 (32)
+   We can therefore define an internal discrete clock τt satisfying
+
+                                         τt+1 = τt + ∆t αt ,                                  (33)
+
+which implies ϕt = ϕ0 + ωτt up to a constant. This is the discrete-time analogue of Eq. (26)–(27).
+   Conclusion: the recursive-time phase warp is mathematically equivalent to evolving the system
+on an internal clock whose tick rate αt depends on state.
+
+13.4      Small-Parameter Expansion and “Dilation-Like” Forms
+In relativity, time dilation factors often appear as square roots that admit small-parameter expan-
+sions. For example, for |v| ≪ c,
+                                    r
+                                                    1 v2
+                                                              4
+                                           v2                 v
+                                      1− 2 =1−           +O 4 .                                (34)
+                                           c        2 c2       c
+
+Likewise, for 2GM/(rc2 ) ≪ 1,
+                            r                       2 2
+                                   2GM      GM      G M
+                                1−    2
+                                        =1−   2
+                                                +O         .                                  (35)
+                                    rc      rc       r2 c4
+
+    Our dilation factor αt in Eq. (31) plays the same mathematical role. If κW/(ω∆t) is small,
+then
+                                                           κ
+                                 αt = 1 + ϵ W (ρt ),  ϵ≡      ,                           (36)
+                                                         ω ∆t
+which is directly comparable to the expansion forms in Eqs. (34)–(35). In other words, state-
+dependent time dilation in physics and recursive time warping here are both perturbations of a
+uniform clock by a state functional.
+
+
+
+
+                                                  21
+13.5    Two-Trajectory Desynchronization and Symmetry Breaking
+The symmetry diagnostic in this work compares two trajectories initialized with mirrored pertur-
+bations. Under recursive time, the key mechanism is not immediate divergence of the state update
+rule, but clock desynchronization.
+          (+) (+)         (−) (−)
+    Let (ρt , ϕt ) and (ρt , ϕt ) denote two trajectories. From Eq. (29),
+                                                                 
+                                                   (+)        (−)
+                             ∆ϕt+1 = ∆ϕt + κ W (ρt ) − W (ρt ) ,                            (37)
+
+so the phase difference accumulates as
+                                                 T −1                      
+                                                              (+)       (−)
+                                                 X
+                            ∆ϕT = ∆ϕ0 + κ                 W (ρt ) − W (ρt ) .                    (38)
+                                                 t=0
+
+    When W has regions of large slope (e.g., bounded tan near steep segments), small differences
+in ρ can produce disproportionately large increments in ∆ϕ. Once ∆ϕ becomes O(1), the two
+trajectories experience effectively different forcing phases, and the state updates can enter distinct
+contraction/expansion sequences. This provides a concrete mathematical pathway for structured
+amplification without requiring global chaos.
+    A heuristic onset condition can be stated as:
+                                         T
+                                         X −1
+                                     κ          W ′ (ρ̃t ) |∆ρt | ≳ 1,                           (39)
+                                          t=0
+
+                                    (+)           (−)
+for some intermediate ρ̃t between ρt and ρt . This inequality expresses the idea that symmetry
+breaking begins when accumulated clock desynchronization becomes order unity. Empirically, this
+transition is captured by the extracted critical boundary κc (ω).
+
+13.6    Interpretation
+The formal correspondence can be summarized as follows:
+                   Physics (relativity)                   Recursive-time model
+                   dτ /dt = α(state)              ↔       τt+1 − τt = ∆t αt
+                   ϕ = Ωτ                         ↔       ϕt+1 − ϕt = ω ∆t αt
+                   clock desynchronization        ↔       phase-warp desynchronization
+   Within this mapping, the “time dilation” analogy is mathematically precise: our recursive warp
+implements a state-dependent internal clock, and symmetry breaking emerges when two initially
+symmetric trajectories cease to share a common temporal phase.
+
+13.7    Lorentz-Factor–Like Parameterizations (Analogy Only)
+The formalism developed above allows a particularly transparent comparison with the structure of
+relativistic time dilation by choosing the dilation factor α to mimic the Lorentz factor.
+    In special relativity, proper time τ and coordinate time t are related by
+                                     dτ  p                          v
+                                        = 1 − β2,              β≡     .                          (40)
+                                     dt                             c
+    This expression can be viewed abstractly as a state-dependent clock rate, where the dilation
+factor is a bounded function satisfying 0 < α ≤ 1. Within our recursive-time framework, an
+
+                                                        22
+analogous structure can be obtained by choosing a warp function such that the effective dilation
+factor
+                                      α(ρ) = 1 + ϵ W (ρ)                                    (41)
+is replaced by a bounded nonlinear form, for example
+                                              p
+                                      α(ρ) = 1 − β(ρ)2 ,                                           (42)
+
+where β(ρ) is any bounded state-dependent function with |β(ρ)| < 1.
+   This leads to a recursive internal clock of the form
+                                                   p
+                                    τt+1 = τt + ∆t 1 − β(ρt )2 ,                                   (43)
+
+and hence a phase evolution                             p
+                                      ϕt+1 = ϕt + ω∆t       1 − β(ρt )2 .                          (44)
+    Formally, this is identical in structure to the relativistic relationship between phase accumulation
+and proper time. The critical distinction is interpretive: in the present work, ρt is an abstract state
+variable of a minimal recursive system rather than a physical velocity, and β(ρ) is a modeling choice
+rather than a physical ratio.
+    The significance of this construction is therefore mathematical rather than physical. It demon-
+strates that the recursive-time mechanism studied here is compatible with the same class of
+bounded, state-dependent clock operators that appear in established physical theory. In both
+cases, divergence between trajectories arises not from instability of the underlying evolution law,
+but from the fact that different states accumulate internal time at different rates.
+    This reinforces the conceptual conclusion that symmetry breaking can emerge purely from loss
+of temporal synchronization, independent of chaos, noise, or instability of the governing equations.
+
+13.8     A Minimal Theorem: Symmetry Breaking Requires Clock Desynchroniza-
+         tion
+We now state a minimal proposition capturing the essential mechanism observed throughout this
+work. The statement is intentionally abstract: it does not depend on the specific kernel used earlier,
+only on the structural form of the recursion.
+
+Setup. Consider a forced recursive system in which the state xt ∈ Rd is updated by a map that
+depends on a phase variable ϕt :
+                                      xt+1 = F (xt , ϕt ) ,                              (45)
+where F is assumed deterministic. The phase evolves according to one of the following two mech-
+anisms:
+   • External clock (no recursion):
+
+                                               ϕt+1 = ϕt + Ω,                                      (46)
+
+       where Ω is a fixed constant.
+
+   • State-dependent clock (recursive time):
+
+                                          ϕt+1 = ϕt + Ω + κ W (xt ),                               (47)
+
+       where W is a warp function and κ controls its strength.
+
+                                                  23
+                           (+)   (+)              (−)      (−)
+    Let two trajectories (xt , ϕt ) and (xt , ϕt ) be initialized with mirrored perturbations of
+size δ, and define the separations
+                                       (+)       (−)                         (+)      (−)
+                            ∆xt = xt          − xt ,              ∆ϕt = ϕt         − ϕt .
+
+Proposition (Clock coherence implies symmetry coherence).                                   Assume that the phase evo-
+lution is trajectory-coherent, meaning
+                                              ∆ϕt ≡ 0           for all t,                                          (48)
+and that F is Lipschitz in x uniformly in ϕ, i.e.
+                          ∥F (x, ϕ) − F (y, ϕ)∥ ≤ L∥x − y∥                   for all x, y, ϕ.                       (49)
+Then the state separation satisfies
+                                              ∥∆xt ∥ ≤ Lt ∥∆x0 ∥.                                                   (50)
+In particular, if L < 1 (contracting dynamics), then ∥∆xt ∥ → 0, and symmetry cannot break.
+
+Interpretation. Under the external clock in Eq. (46), two trajectories share the same phase
+sequence ϕt and therefore satisfy ∆ϕt ≡ 0. In this case, any symmetry breaking must come from
+non-contracting dynamics of F itself (e.g. chaos), not from forcing structure.
+
+Proposition (Recursive time induces clock desynchronization).                                   Under the recursive clock
+in Eq. (47), the phase difference evolves as
+                                                               
+                                                  (+)       (−)
+                              ∆ϕt+1 = ∆ϕt + κ W (xt ) − W (xt ) .                                                   (51)
+If W is locally Lipschitz with constant M on the relevant domain, then
+                                      |∆ϕt+1 | ≤ |∆ϕt | + κM ∥∆xt ∥.                                                (52)
+Thus, even when F is contracting in x for fixed ϕ, recursive time provides a channel by which small
+state differences can accumulate into O(1) phase differences.
+
+Minimal onset condition. A sufficient condition for effective desynchronization is that the
+accumulated phase drift becomes order unity:
+                                                           T
+                                                           X −1
+                           |∆ϕT | ≳ 1        ⇐=        κ          W ′ (x̃t ) ∥∆xt ∥ ≳ 1,                            (53)
+                                                           t=0
+                                        (+)             (−)
+for intermediate states x̃t between xt and xt . Once |∆ϕt | becomes O(1), the two trajectories
+effectively experience different forcing phases, enabling structured amplification even in otherwise
+stable systems.
+
+Conclusion (minimal mechanism). Taken together, these propositions isolate the core mech-
+anism observed empirically in this work:
+     In contracting forced recursions, symmetry breaking requires loss of clock coherence.
+     Recursive time provides a direct and minimal route to such clock desynchronization.
+    This statement is intentionally conservative: it does not assert that desynchronization is nec-
+essary for all possible forms of symmetry breaking, but it formalizes why, within the stable (non-
+chaotic) regime studied here, the appearance of a symmetry-breaking phase boundary is naturally
+explained by clock desynchronization.
+
+                                                           24
+

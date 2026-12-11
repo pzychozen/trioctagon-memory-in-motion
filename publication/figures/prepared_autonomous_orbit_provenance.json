@@ -1,0 +1,22 @@
+{
+  "source": "evidence/replays/memory_motion_probe_05_results.json",
+  "source_sha256": "20edeebaa0e9906ade9c00c5e84aaa67be11f9d20f14178640d8a21eedeeafc2",
+  "record": "replays[-1]",
+  "N": 256,
+  "rtol": 3e-13,
+  "atol": 3e-15,
+  "samples": 257,
+  "time_over_T": [
+    0.0,
+    2.0
+  ],
+  "new_simulation": false,
+  "quantities": [
+    "signed native chirality",
+    "native stock",
+    "carrier stock",
+    "receiver stock",
+    "total stock"
+  ],
+  "max_recorded_energy_residual": 2.6645352591003757e-15
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "text_files_scanned": 229,
+  "checks": [
+    "host_path",
+    "github_token",
+    "api_key",
+    "private_key",
+    "credential_url",
+    "secret_assignment"
+  ],
+  "findings": [],
+  "private_archive_unchanged": true,
+  "scope": "Pattern scan plus manual review of sources, license notices, metadata and executable dependency paths. Not a guarantee against every possible secret format."
+}

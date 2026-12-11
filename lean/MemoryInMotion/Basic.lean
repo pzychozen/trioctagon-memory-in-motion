@@ -1,0 +1,3 @@
+module
+
+def hello := "world"

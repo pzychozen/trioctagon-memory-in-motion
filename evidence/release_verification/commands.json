@@ -1,0 +1,228 @@
+[
+  {
+    "command": [
+      "python",
+      "-B",
+      "tools/replay_originals.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 26.530999999988126,
+    "log": "command_00.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "basic"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.8589999999967404,
+    "log": "command_01.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "floquet_finite",
+      "32",
+      ".4"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 3.7820000000065193,
+    "log": "command_02.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "floquet_finite",
+      "64",
+      ".4"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 13.780999999988126,
+    "log": "command_03.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "floquet_finite",
+      "64",
+      ".4",
+      "2e-12"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 25.437000000005355,
+    "log": "command_04.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "floquet_finite",
+      "64",
+      ".05"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 11.047000000020489,
+    "log": "command_05.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "nonlinear"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 27.875,
+    "log": "command_06.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "matched_offset",
+      "32",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 8.73499999998603,
+    "log": "command_07.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "matched_offset",
+      "64",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 21.530999999988126,
+    "log": "command_08.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "old_unloaded",
+      "32",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 9.453000000008615,
+    "log": "command_09.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "old_unloaded",
+      "64",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 16.48399999999674,
+    "log": "command_10.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "phase_0.2",
+      "32",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 8.969000000011874,
+    "log": "command_11.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "phase_0.2",
+      "64",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 19.328000000008615,
+    "log": "command_12.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "phase_1.5707963267948966",
+      "32",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 10.09399999998277,
+    "log": "command_13.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "phase_1.5707963267948966",
+      "64",
+      "60"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 17.844000000011874,
+    "log": "command_14.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "dark",
+      "32",
+      "2"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.264999999984866,
+    "log": "command_15.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "research/rx_experiments.py",
+      "launch",
+      "matched_offset",
+      "64",
+      "60",
+      "2e-12"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 29.625,
+    "log": "command_16.log"
+  }
+]

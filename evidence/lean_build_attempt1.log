@@ -1,0 +1,239 @@
+⚠ [18355/18371] Built MemoryInMotion.PeriodicExistence (7.6s)
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/PeriodicExistence.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.PeriodicExistence`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/PeriodicExistence.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18356/18371] Ran MemoryInMotion.PeriodicExistence:irArts
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18357/18371] Built MemoryInMotion.EMA (7.8s)
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/EMA.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.EMA`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/EMA.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18358/18371] Ran MemoryInMotion.EMA:irArts
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18359/18371] Built MemoryInMotion.History (7.7s)
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/History.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.History`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/History.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/History.lean:8:52: missing space in the source
+
+This part of the code
+  'a*d-b*c ≠ 0)'
+should be written as
+  'a * d'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:9:11: missing space in the source
+
+This part of the code
+  'a*x+b*y=0) (h₂'
+should be written as
+  'a * x'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:9:28: missing space in the source
+
+This part of the code
+  'c*x+d*y=0) :'
+should be written as
+  'c * x'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:15:31: missing space in the source
+
+This part of the code
+  '(t+P)=f'
+should be written as
+  '(t + P)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:15:34: missing space in the source
+
+This part of the code
+  '(t+P)=f t)'
+should be written as
+  'P) = f'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:21:51: missing space in the source
+
+This part of the code
+  '-Q=Q+integral)'
+should be written as
+  '-Q = Q'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18360/18371] Ran MemoryInMotion.History:irArts
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18361/18371] Building MemoryInMotion.Geometry (7.8s)
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=<research-root>\lean\.lake\packages\Cli\.lake\build\lib\lean;<research-root>\lean\.lake\packages\batteries\.lake\build\lib\lean;<research-root>\lean\.lake\packages\Qq\.lake\build\lib\lean;<research-root>\lean\.lake\packages\aesop\.lake\build\lib\lean;<research-root>\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;<research-root>\lean\.lake\packages\importGraph\.lake\build\lib\lean;<research-root>\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;<research-root>\lean\.lake\packages\plausible\.lake\build\lib\lean;<research-root>\lean\.lake\packages\mathlib\.lake\build\lib\lean;<research-root>\lean\.lake\build\lib\lean <elan-home>\toolchains\leanprover--lean4---v4.37.0-rc2\bin\lean.exe <research-root>\lean\MemoryInMotion\Geometry.lean -o <research-root>\lean\.lake\build\lib\lean\MemoryInMotion\Geometry.olean -i <research-root>\lean\.lake\build\lib\lean\MemoryInMotion\Geometry.ilean -c <research-root>\lean\.lake\build\ir\MemoryInMotion\Geometry.c --setup <research-root>\lean\.lake\build\ir\MemoryInMotion\Geometry.setup.json --json
+warning: MemoryInMotion/Geometry.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/Geometry.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+error: MemoryInMotion/Geometry.lean:14:53: unsolved goals
+case x
+u : V3
+⊢ u.y * u.z - u.z * u.y = 0
+
+case y
+u : V3
+⊢ u.z * u.x - u.x * u.z = 0
+
+case z
+u : V3
+⊢ u.x * u.y - u.y * u.x = 0
+⚠ [18365/18371] Built MemoryInMotion.PeriodicBounds (7.8s)
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/PeriodicBounds.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.PeriodicBounds`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/PeriodicBounds.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18366/18371] Ran MemoryInMotion.PeriodicBounds:irArts
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18367/18371] Building MemoryInMotion.InvariantSector (11s)
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=<research-root>\lean\.lake\packages\Cli\.lake\build\lib\lean;<research-root>\lean\.lake\packages\batteries\.lake\build\lib\lean;<research-root>\lean\.lake\packages\Qq\.lake\build\lib\lean;<research-root>\lean\.lake\packages\aesop\.lake\build\lib\lean;<research-root>\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;<research-root>\lean\.lake\packages\importGraph\.lake\build\lib\lean;<research-root>\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;<research-root>\lean\.lake\packages\plausible\.lake\build\lib\lean;<research-root>\lean\.lake\packages\mathlib\.lake\build\lib\lean;<research-root>\lean\.lake\build\lib\lean <elan-home>\toolchains\leanprover--lean4---v4.37.0-rc2\bin\lean.exe <research-root>\lean\MemoryInMotion\InvariantSector.lean -o <research-root>\lean\.lake\build\lib\lean\MemoryInMotion\InvariantSector.olean -i <research-root>\lean\.lake\build\lib\lean\MemoryInMotion\InvariantSector.ilean -c <research-root>\lean\.lake\build\ir\MemoryInMotion\InvariantSector.c --setup <research-root>\lean\.lake\build\ir\MemoryInMotion\InvariantSector.setup.json --json
+warning: MemoryInMotion/InvariantSector.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.InvariantSector`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/InvariantSector.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: MemoryInMotion/InvariantSector.lean:11:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: MemoryInMotion/InvariantSector.lean:11:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: MemoryInMotion/InvariantSector.lean:9:67: unsolved goals
+case e'_8
+u v Z : ℝ → ℝ
+t g d : ℝ
+hu : HasDerivAt u (g * v t * d) t
+hv : HasDerivAt v (g * u t * d) t
+hZ : HasDerivAt Z d t
+he : HasDerivAt (Real.exp ∘ fun y ↦ -g * Z y) (Real.exp (-g * Z t) * (-g * d)) t
+⊢ (fun s ↦ Real.exp (-(g * Z s)) * u s + Real.exp (-(g * Z s)) * v s) =
+    (Real.exp ∘ fun y ↦ -(g * Z y)) * u + (Real.exp ∘ fun y ↦ -(g * Z y)) * v
+
+case e'_9
+u v Z : ℝ → ℝ
+t g d : ℝ
+hu : HasDerivAt u (g * v t * d) t
+hv : HasDerivAt v (g * u t * d) t
+hZ : HasDerivAt Z d t
+he : HasDerivAt (Real.exp ∘ fun y ↦ -g * Z y) (Real.exp (-g * Z t) * (-g * d)) t
+⊢ 0 =
+    -(g * Real.exp (-(g * Z t)) * d * (u + v) t) + g * d * (Real.exp ∘ fun y ↦ -(g * Z y)) t * v t +
+      g * d * (Real.exp ∘ fun y ↦ -(g * Z y)) t * u t
+info: MemoryInMotion/InvariantSector.lean:19:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: MemoryInMotion/InvariantSector.lean:19:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: MemoryInMotion/InvariantSector.lean:17:66: unsolved goals
+case e'_8
+u v Z : ℝ → ℝ
+t g d : ℝ
+hu : HasDerivAt u (g * v t * d) t
+hv : HasDerivAt v (g * u t * d) t
+hZ : HasDerivAt Z d t
+he : HasDerivAt (Real.exp ∘ fun y ↦ g * Z y) (Real.exp (g * Z t) * (g * d)) t
+⊢ (fun s ↦ Real.exp (g * Z s) * u s - Real.exp (g * Z s) * v s) =
+    (Real.exp ∘ fun y ↦ g * Z y) * u - (Real.exp ∘ fun y ↦ g * Z y) * v
+
+case e'_9
+u v Z : ℝ → ℝ
+t g d : ℝ
+hu : HasDerivAt u (g * v t * d) t
+hv : HasDerivAt v (g * u t * d) t
+hZ : HasDerivAt Z d t
+he : HasDerivAt (Real.exp ∘ fun y ↦ g * Z y) (Real.exp (g * Z t) * (g * d)) t
+⊢ 0 =
+    g * Real.exp (g * Z t) * d * (u - v) t + g * d * (Real.exp ∘ fun y ↦ g * Z y) t * v t -
+      g * d * (Real.exp ∘ fun y ↦ g * Z y) t * u t
+⚠ [18369/18371] Ran MemoryInMotion
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Some required targets logged failures:
+- MemoryInMotion.Geometry
+- MemoryInMotion.InvariantSector
+error: build failed

@@ -1,0 +1,307 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,graphicx,hyperref,microtype}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{placeins}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Om}{\Omega}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\crossm}[1]{[#1]_{\times}}
+\title{Memory in Motion:\\Autonomous History, Observable Periods,\\and Obstructions to Empty-Carrier Recurrence}
+\author{Research direction: Hilmir Fr\'{i}mann Halld\'{o}rsson\\
+\small Mathematical and computational preparation with GPT and Codex}
+\date{11 December 2026\\\small Version 0.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+We consolidate six investigations that distinguish motion, retained history, temporal order and observation in explicitly defined mathematical models. An archived native triad map admits stationary geometry while a bounded exponential observer records update count and prescribed visit order. A periodic carrier can have identical present fields but different delayed observations; a separately defined transport extension can retain dormant distinctions that later alter native motion. In continuous reciprocal chiral exchange (RX), endogenous carrier history and noncommuting receiver-coordinate transport coexist with an analytically constructed nonlinear periodic family. Independent review confirms that prepared family for amplitudes $0<a\le .4$, with full signed period $2T$ and minimum receiver-stock period $T$. Investigation 06 identifies its symmetric invariant leaf, corrects an unmatched-stock negative control, and proves that an active empty launch cannot return to an empty carrier before one circulation in the exact finite-tent continuum model. The endpoint $T$ is also excluded in the offset symmetric sector. Real Fourier-Galerkin systems preserve volume; refined finite-dimensional Floquet and nonlinear perturbation calculations show no resolved instability but do not prove continuum orbital stability. Empty launches exhibit multiple endogenous frequencies and partial returns, without a certified new periodic orbit. Thirty-four Lean theorems certify selected algebra, invariant derivatives, exact rational estimates and an abstract contraction statement; the complete PDE and recurrence arguments remain analytical. None of these results identifies model time or trial stock with physical proper time or energy.
+\end{abstract}
+
+\section{Question, models and evidence levels}
+The question is whether an autonomous geometric system can generate history, retain distinctions hidden from a partial observer, and have that retained state influence subsequent motion. An affirmative example of prepared recurrence does not by itself establish spontaneous periodicity from empty external stores. Conversely, one failed initialization cannot prove a universal impossibility.
+
+We distinguish four evidential levels throughout: \textbf{Lean-checked} means the stated theorem, with its explicit assumptions, was accepted by the compiler and audited for axioms; \textbf{analytical} means a written argument independently reviewed from its equations; \textbf{numerical} means a specified finite calculation with recorded resolution and errors; \textbf{physical hypothesis} means an interpretation not established by these models. The artifact bundle records narrower formal statements separately from the larger scientific claims they support.
+
+Four constructions must not be conflated. The native map is a discrete complex-triad update. C1 is a conditional linear periodic carrier, with prescribed input in investigations 01--02. C6 is its passive delayed exterior observation, without loading. The T extension adds explicit transport fibers and a separate receiver, used in investigation 03. RX couples the native triad, the original carrier and a reversible two-coordinate receiver; investigations 04--06 concern its continuous exchange flow, with no discrete native jumps. These models share some geometry, but not the same state or equations.
+
+\section{The retained continuous exchange system}
+Let $\Om=a+ib\in\C^3$, $z\in\R^2$, and real periodic carrier fields $p,r$ on a circle of length $L$. At the fixed yaw, with positive gain $G$,
+\begin{equation}
+ K=\frac G{\sqrt7}\begin{pmatrix}\sqrt2&\sqrt2&\sqrt3\\\sqrt2&\sqrt2&-\sqrt3\end{pmatrix},\quad
+ f=K(a\times b),\quad Bq=b_1q_1+b_2q_2,\quad y=B^*p.
+\end{equation}
+The two normalized triangular profiles have half-support $\epsilon=L/32$ and centers $s_{1,2}=L/2\mp R\theta$, where
+\begin{equation}
+ R=\frac{\sqrt7}{2}\frac{\sqrt3/12+\sqrt6/4}{1+\sqrt3/2},\quad L=2\pi R,
+ \quad\theta=\arctan(2/\sqrt3).
+\end{equation}
+Thus $R\simeq .5364520972$, $L\simeq3.3706279350$. Neither contact is moved to a grid or replaced by a point source. The equations, with positive finite coefficients, are
+\begin{align}
+ \dot\Om&=-i\mu(K^Ty)\times\Om,&\mu&=\frac{\eta_N}{2\alpha_N},\label{eq:rx1}\\
+ p_t+cr_s&=Bq,&q&=\eta_Nf-\eta_Rz,\\
+ r_t+cp_s&=0,&\dot z&=\frac{\eta_R}{\beta_R}y.\label{eq:rx3}
+\end{align}
+The inherited RX well-posedness argument gives a unique global two-sided mild flow in $\R^6\times L^2_{\rm per}{}^2\times\R^2$, with $C^1$ finite coordinates; $H^1$ carrier preparations give strong solutions. It uses bounded finite-width ports, a translation-group Duhamel equation, local contraction, conservation by regular approximation, and a positive energy bound for global restart \cite{rx}.
+
+The trial stock and native invariants are
+\begin{align}
+ H&=H_N+H_C+H_R=\frac{\alpha_N}{2}\|\Om\|^2+
+ \frac12\int_0^L(p^2+r^2)\,ds+\frac{\beta_R}{2}\|z\|^2,\label{eq:H}\\
+ D&=\Om\cdot\Om,\qquad J=\|\Om\|^2-2|e\cdot\Om|^2,
+ \quad e=(1,-1,0)/\sqrt2.\label{eq:inv}
+\end{align}
+Here $D$ is complex bilinear, not a Hermitian norm, and $J$ is the inherited fixed-yaw projection invariant \cite{cap}. The spatial mean of $r$ is constant. Direct triple products give
+\begin{equation}
+ \dot H_N=-\eta_N f\cdot y,\quad \dot H_C=(\eta_Nf-\eta_Rz)\cdot y,
+ \quad\dot H_R=\eta_Rz\cdot y.
+\end{equation}
+Selected algebraic rate identities are Lean-checked. This does not formalize the global PDE theorem. The joint native floor is $\|\Om\|^2\ge\max(|D|,J)$; from empty stores it bounds external stock, without asserting that the bound is attained.
+
+\section{What investigations 01--04 establish}
+\subsection{Stationary geometry and retained update order}
+The archived native implementation first applies the simultaneous onsite and graph prestage, then harmonic-three phase synchronization. Its positive aligned stationary amplitudes satisfy
+\begin{equation}
+ \varepsilon r_i(k_i-r_i^2)+g\left(\sum_jr_j-3r_i\right)=0.
+\end{equation}
+Common phase leaves the norm and pairwise chirality unchanged on this regular family. This equivariance needs qualification at zero prestages, where the implementation adopts a fixed $\operatorname{Arg}_0$ convention. No autonomous phase motion follows from externally imposed visits to the stationary family.
+
+For an exponential moving average $m_{n+1}=a m_n+(1-a)j_n$, constant innovation gives
+\begin{equation}
+ m_n=j+a^n(m_0-j).
+\end{equation}
+Reversing two $n$-update blocks of innovations $+j,-j$, followed by the same $h$ zero tail, changes the final memory by $2j(1-a^n)^2a^h$, despite equal native endpoints and ordinary staged observations. These identities are Lean-checked. At $a=99/100$, distinct equal-length binary words are distinct in exact arithmetic: equality would make $99/100$ a root of a nonzero integer polynomial with leading coefficient $\pm1$, contrary to the rational-root theorem. This last argument is analytical, not yet formalized.
+
+Count inference $n=\log(1-m/j)/\log a$ becomes ill-conditioned near saturation:
+\begin{equation}
+ \left|\frac{dn}{dm}\right|=\frac1{|j-m||\log a|},\qquad
+ |m_{n+1}-m_n|=|j|(1-a)a^n\quad(m_0=0).
+\end{equation}
+At the probe's $j\simeq .83611554$, an absolute resolution $10^{-8}$ loses adjacent-count separation after approximately 1356 updates. Exact injectivity is not unlimited reliable memory. The explicit native clock and its supplied time increment are separate from the map and from EMA.
+
+\subsection{Equal carrier endpoints and delayed information}
+For C1, $w_\sigma=p+\sigma r$ translates with speed $\sigma c$, so its free group has period $T=L/c$. Two one-circuit source pulses give the same final sum in either order. Equal opposite pulses cancel the complete terminal carrier. Nevertheless, C6 samples earlier fields at $t-d(s)/c_e$; its positive scalar weight can give opposite nonzero records at this shared zero endpoint. The backward terminal-zero characteristic formula makes positivity explicit on a set of nonzero length near a contact. The contrast disappears at zero delay and once every retarded sample lies after cancellation. Passive observation stores no independently accounted receiver energy.
+
+Investigation 03 instead prepares different incoming states in the existing T transport extension. Before the first far return its exact near force is $-\kappa^2Q+\sqrt2\kappa J^*b$. Opposite pulse orders have identical initial stock and conjugate native responses. For pulse duration $\Delta$ their leading native change is
+\begin{equation}
+ \Delta\Om=-i\mu\sqrt2\kappa m(K^Tv\times r_0)\Delta^2+o(\Delta^2),
+ \qquad m=2/(3\epsilon).
+\end{equation}
+The coefficient comes from the signed chronological moment, not the zero signed area of the pulse pair. Native credit is of order $\Delta^4$. The replay stops at $.055<.0594$, within the first-delay slab. The preloaded transport profiles are intentionally different complete states.
+
+\subsection{Logical correlations and autonomous geometric history}
+The ideal teleportation calculation with a Bell reference retains the classical records. Conditional reference--destination mutual information rises $0\to1\to2$ bits: the joint state is successively maximally mixed, a mixture of two orthogonal Bell states, and a pure Bell state. The destination marginal remains $I/2$. Averaging away the records removes the correlation until branch-dependent classical correction. These are logical state/density-matrix calculations, not a replay of the protected Quantum Lab backend or a signaling mechanism.
+
+For RX from zero carrier, elimination of the actual endogenous source gives
+\begin{equation}
+ y(t)=\int_0^tR_B(t-u)q(u)\,du,\quad
+ [R_B(v)]_{ij}=\frac12\int b_i(s)[b_j(s-cv)+b_j(s+cv)]\,ds.
+\end{equation}
+The exact tent-overlap kernel is $T$-periodic. An early source interval therefore has a periodically returning contribution, although the total signal includes every later source and need not repeat. This linear decomposition is not a conserved tagged-energy cohort.
+
+Writing $\gamma=\mu\beta_R/\eta_R$ gives the native path relation
+\begin{equation}
+ d\Om=(A_1dz_1+A_2dz_2)\Om,\quad A_i=-i\gamma\crossm{k_i},\quad
+ [A_1,A_2]=-\gamma^2\crossm{k_1\times k_2}.
+\end{equation}
+The cross-product commutator is Lean-checked. The curvature axis is projected out by $K$ and its magnitude is $4\sqrt3G^2/7$. A positively ordered small rectangle has transport $I-h^2[A_1,A_2]+O(h^3)$. Such rectangles are kinematic comparisons, not asserted autonomous loops. For the actual empty launch $(1,e^{i\phi},1)$, the signed receiver area obeys
+\begin{equation}
+ S(t)=-\frac{(\eta_R/\beta_R)^2\mu\eta_N^3m^3}{288}
+ \det(f_0,P_0f_0)t^6+o(t^6),
+\end{equation}
+where $P_0=K(\|\Om_0\|^2I-a_0a_0^T-b_0b_0^T)K^T$ and
+$\det(f_0,P_0f_0)=12\sqrt6G^4\sin^2\phi(\cos\phi-1)/49$.
+Thus nonzero order-sensitive path bending can arise autonomously. The native deviation from straight-chord transport has leading term $\gamma^2S(t)\crossm{k_1\times k_2}\Om_0$. Area need not be monotone and is not itself a clock. The smallest-time coherent-example numerical ratio changes from $.96269$ to $.97842$ on replay: cancellation in tiny state differences limits relative reproducibility, and these ratios do not certify the analytical coefficient.
+
+\section{The prepared periodic family: reviewed analytical result}
+Set all coefficients and $G,c$ to one. Define $v=(1,1)/\sqrt2$, $k=\|K^Tv\|=\sqrt{8/7}$, $w=K^Tv/k$, $e_1=e$, $e_2=w\times e_1$. Reflection-even $p$ and reflection-odd $r$ preserve $y=Yv$, $z=Zv$. The exact native sector is
+\begin{equation}
+ \Om=\sqrt D[\cosh(kZ/2)e_1-i\sinh(kZ/2)e_2],\quad
+ q=-Z-\frac{Dk}{2}\sinh(kZ).
+\end{equation}
+Seek an even half-wave-antisymmetric $Z$ of period $P=2T$, with odd harmonics $j\nu$, $\nu=\pi/L$. These frequencies avoid every spatial resonance. The periodic Green kernel is $G_j(s)=\sin(\omega_j|\operatorname{wrap}_L s|)/(2\omega_j)$, and $S_j=\langle Bv,(\omega_j^2+\partial_s^2)^{-1}Bv\rangle$. Exact tent integration gives
+\begin{equation}\label{eq:S}
+ S_j=\frac1{\omega_j}\int_0^2F(x)\sin(\omega_j\epsilon x)\,dx+
+ \frac{\sin(j\theta)\sinc^4(j\pi/64)}{2\omega_j},
+\end{equation}
+with $F(x)=2/3-x^2+x^3/2$ on $[0,1]$ and $(2-x)^3/6$ on $[1,2]$.
+
+\begin{theorem}[Prepared family, investigation 05; analytical]
+For each $0<a\le .4$ there is a nontrivial RX solution in this sector with first cosine coefficient $a$, higher-coefficient Wiener norm at most $.05a$, and a selected $D>0$. Its minimum full signed period is $2T$, and its minimum receiver-stock period is $T$. Uniqueness is asserted only within this fixed-point ball and ansatz.
+\end{theorem}
+\begin{proof}[Reviewed proof outline]
+The exact Green formula gives $.4<S_1<1$, $\sup_{j\ge3,\ j\text{ odd}}|S_j|<.13$ and $|S_j|\le1/(j\nu)$. Write $Z=a\cos\vartheta+W$, $N(Z)=\sinh(kZ)/k-Z$, $b_0=1/S_1-1$, $b_D=Dk^2/2$. First-harmonic elimination gives
+\begin{equation}
+ b_D=\frac{b_0}{1+N_1(Z)/a},\quad
+ W=b_D\mathcal M_\perp[I-(1+b_D)\mathcal M_\perp]^{-1}\Pi_\perp N(Z).
+\end{equation}
+On the ball, $\|Z\|_W\le.42$, $\|N\|_W/a<.0375$, $\operatorname{Lip}N<.104$, $b_D<1.56$ and the denominator exceeds $.66$. The multiplier and its parameter derivative have norms below $.31,.34$. The image radius is at most $.011625a$ and its Lipschitz constant at most
+\begin{equation}
+ .31(.104)+.34\frac{1.5(.104)}{(1-.0375)^2}(.0375)
+ =.03438700624\ldots<.04.
+\end{equation}
+The complete-space contraction theorem gives existence. The $1/j$ multiplier bound bootstraps every finite temporal Wiener weight. Spatial reconstruction is bounded by $1/\nu$ because $|j-2|n||\ge1$; with the actual $H^1$ tents it yields a strong carrier solution. No finite harmonic cutoff enters this argument.
+
+The nonzero first harmonic gives minimum signed period $2T$. Half-wave antisymmetry makes every stock $T$-periodic. The second coefficient of $Z^2$ differs from $a^2/2$ by at most $.1025a^2$, so it is nonzero and fixes the minimum receiver-stock period at $T$.
+\end{proof}
+
+The small-amplitude expansion is $D=D_0-D_0k^2a^2/8+O(a^4)$ and
+$Z_3=S_3D_0k^4a^3/[48(1-S_3/S_1)]+O(a^5)$, with $D_0=2(1/S_1-1)/k^2$.
+The scaled contraction gives continuity in amplitude and analytic dependence near zero. At $a=.4$, $D\simeq2.27281652483$, $Z(0)\simeq.40066460236$ and $P\simeq6.74125587006$. The $.8$ numerical witness is outside the theorem.
+
+At $T/2$ and $3T/2$, native and receiver states coincide and all stocks agree, while nonzero carrier $p$ profiles and native velocities are opposite. A derivative-tail bound below $.096a$ prevents cancellation of the leading velocity. Since the free carrier group satisfies $U(T)=I$ and the full orbit has $Q(t+T)=-Q(t)$, its endogenous one-circuit Duhamel contribution is exactly $-2Q(t)$. The hidden distinction belongs to the full signed carrier state, not a failure of deterministic uniqueness.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.95\textwidth]{figures/prepared_autonomous_orbit.pdf}
+\caption{Prepared autonomous orbit over two carrier periods, $0\le t/T\le2$, for $a=.4$. Signed native chirality reverses after $T$ and returns after $2T$; the individual native, carrier and receiver stocks repeat after $T$ while their sum stays constant. The graph uses the existing 257 samples from investigation 05's $N=256$ tight-tolerance replay, without a new simulation. The branch is prepared with nonzero external stores.}
+\label{fig:prepared}
+\end{figure}
+\FloatBarrier
+
+\section{New invariant-leaf and exact-return obstructions}
+\subsection{The symmetric integral and offset launches}
+For general positive coefficients in the same sector, put $A=-i\gamma k\crossm w$. Then $\dot\Om=A\Om\dot Z$, and
+\begin{equation}
+ C=e^{-AZ}\Om\quad\text{is constant}.\label{eq:C}
+\end{equation}
+Differentiation cancels the two terms because $A$ is constant. The two real boost-coordinate derivative identities underlying this cancellation are Lean-checked; a global matrix-exponential flow theorem is not.
+
+The prepared branch has $C=\sqrt D e_1$. At empty external state $Z=0$, matching this $C$ forces $\Om=\sqrt D e_1$, hence zero chirality and a stationary full state by uniqueness. In addition, the old unloaded comparison removes $.2184466100$, about $14.95\%$ of total stock. Different conserved norms prevent convergence to the same complete prepared orbit.
+
+An energy-matched empty launch can instead use a different leaf:
+\begin{equation}
+ \Om(Z)=\sqrt D[\cosh(\gamma k(Z+\delta))e_1-i\sinh(\gamma k(Z+\delta))e_2].
+\end{equation}
+Its strictly convex potential satisfies
+\begin{equation}
+ V_\delta(Z)=\frac{\beta_R Z^2}{2}+\frac{\alpha_ND}{2}\cosh(2\gamma k(Z+\delta)),
+ \quad H=V_\delta(Z)+H_C,\quad q=-\frac{\eta_R}{\beta_R}V'_\delta(Z).
+\end{equation}
+For $\delta\ne0$ the empty launch is active. Its accessible receiver interval has endpoints zero and the other solution of $V_\delta(Z)=V_\delta(0)$. At any later $Z=0$, conservation forces $H_C=0$ and hence a full-state return. For unit coefficients, matching the $.4$ branch's $H,D$ also matches $J=-D$, but changes $C$. It gives $\delta\simeq.69086969456$ and accessible interval approximately $[-.79632490334,0]$.
+
+\subsection{Fourier cancellation with the actual finite tents}
+For initially zero carrier and any candidate return time $P>0$, characteristics give
+\begin{equation}\label{eq:moments}
+ \widehat w_{\sigma,n}(P)=e^{-i\sigma\omega_nP}
+ \sum_{i=1}^2\widehat b_{i,n}\int_0^P e^{i\sigma\omega_nt}q_i(t)\,dt,
+ \quad\omega_n=2\pi nc/L.
+\end{equation}
+Here $\widehat b_{i,n}=L^{-1}\sinc^2(n\pi/32)e^{-2\pi ins_i/L}$. The only nonzero-index profile zeros are $n=32m$. For other nonzero $n$, both propagation signs and real $q$ give two equations with conjugate profile rows. Their determinant is a nonzero multiple of $\sin(2n\theta)$. To see it is nonzero, rationality of $\theta/\pi$ would make $e^{2i\theta}$ a root of unity, whereas $2\cos2\theta=-2/7$ cannot be a rational algebraic integer. Thus each individual port moment vanishes at all nonmultiples of 32. At zero frequency only the sum of the two means is constrained. The complex two-by-two elimination and nonzero exponential factor are Lean-checked; Fourier completeness is used analytically below.
+
+\begin{theorem}[No subcircuit empty-carrier return; new analytical result]\label{thm:noreturn}
+In the exact continuum RX with these finite tents and contact geometry, an empty external preparation with $K(a_0\times b_0)\ne0$ cannot have $p(P)=r(P)=0$ for any $0<P<T=L/c$.
+\end{theorem}
+\begin{proof}
+If the carrier vanished, extend each continuous $q_i$ by zero from $(P,T)$ and periodically with period $T$. Equation \eqref{eq:moments} eliminates every Fourier coefficient not divisible by 32. Fourier uniqueness therefore makes each extension $T/32$-periodic almost everywhere. Its piecewise continuous representative can jump only at $0$ and $P$ modulo $T$. A nonzero jump at zero would have 32 distinct translates under this shorter periodicity, impossible with at most two possible jump locations. Hence $q_i(0)=0$ for both ports. But the empty RX launch has $q(0)=\eta_NK(a_0\times b_0)\ne0$. Continuity of the endogenous drive follows from the inherited $C^1$ native and receiver coordinates.
+\end{proof}
+The statement concerns all spatial modes and both propagation signs; it is not a finite-Galerkin no-return theorem. It does not exclude later or approximate returns. Prescribed smooth pulse trains that start with zero drive can evade the active-launch hypothesis. For arbitrary prescribed drive, the simpler bound $P\le31T/32$ forces zero drive because the zero extension then contains an entire short period.
+
+\begin{corollary}[Symmetric endpoint; new analytical result]
+In the offset sector above, a nonstationary empty launch cannot return to empty carrier at $P=T$ either.
+\end{corollary}
+\begin{proof}
+At $T$, the moment conditions make $q$ $T/32$-periodic. Strict convexity makes the scalar relation $q=-(\eta_R/\beta_R)V'_\delta(Z)$ invertible, so $Z(T/32)=0$. Conservation forces zero carrier there, contradicting Theorem \ref{thm:noreturn}.
+\end{proof}
+For a putative orbit of period $mT$, moment constraints remove temporal harmonics $mn$ except spatial profile zeros. At $2T$ odd harmonics remain admissible, while even ones are excluded except multiples of 64. For arbitrary $P$, the integral constraints \eqref{eq:moments}, rather than a prescribed harmonic ansatz, are the relevant boundary conditions.
+
+\section{Recurrence, stability and what computations resolve}
+\subsection{Finite-dimensional volume and natural frequencies}
+The real orthonormal Galerkin coordinates consist of six native, two receiver and two sets of $1+2N$ real carrier coordinates. Their dimension is $10+4N$. The spatial derivative has skew blocks $\left(\begin{smallmatrix}0&k_n\\-k_n&0\end{smallmatrix}\right)$ and the ports use the same projected $B_N$ and adjoint $B_N^T$.
+
+\begin{proposition}[Finite Galerkin flow; analytical]
+The finite real Fourier-Galerkin RX vector field is divergence-free, preserves positive quadratic stock, and has a global volume-preserving flow. Almost every point in a bounded energy ball is recurrent with respect to full-dimensional Lebesgue measure. A periodic orbit cannot attract an open full-dimensional basin.
+\end{proposition}
+\begin{proof}
+Each diagonal Jacobian entry vanishes: $a'$ is independent of $a$, $b'$ of $b$, $z'$ of $z$, $p'$ of $p$, and $r'$ of $r$. Paired ports and the skew derivative cancel stock work. Energy balls are compact invariant finite-volume sets, so global existence, Liouville's formula and the finite-measure recurrence theorem apply. An open attracting basin would contain positive-volume non-orbit points whose approach to the cycle conflicts with recurrence (or conservation of volume in shrinking tubular neighborhoods).
+\end{proof}
+The measure-zero empty-launch manifold and fixed invariant leaves are not covered by that almost-everywhere statement without a separate measure argument. No infinite-dimensional Liouville or recurrence claim follows. The reverser $(\Om,z,p,r)\mapsto(\Om,z,-p,r)$ and two-sided uniqueness also prevent finite-time joining of a different complete periodic trajectory.
+
+In the offset symmetric sector, carrier elimination gives
+$\dot Z(t)=-\int_0^tR_b(t-u)V'_\delta(Z(u))\,du$ at unit coefficients. Linearizing at its unique potential minimum $Z_*$ gives the dispersion equation
+\begin{equation}
+ 1=\kappa S(\omega),\quad \kappa=V''_\delta(Z_*),\quad
+ S(\omega)=L\sum_n\frac{|\widehat b_n|^2}{\omega^2-\omega_n^2}.
+\end{equation}
+Between active positive poles $S'(\omega)<0$, producing a root in each adjacent interval, including the interval from zero to the first active pole. Profile zeros and free dark modes require separate treatment. Representative linear periods are $1.99117T$, $.84620T$ and $.32427T$; the finite nonlinear spectra contain corresponding multiple frequencies. Their ratios were not prescribed, but spectral peaks are not exact observable periods.
+
+\subsection{Replays, Floquet calculations and empty launches}
+All five original scripts passed unchanged, using an archived kernel matching the supplied hashes. Probe 05's independent full two-port replay produced:
+\begin{center}
+\begin{tabular}{rrr}\toprule
+Spatial cutoff $N$ & Relative return error & Interpretation\\\midrule
+64 & $2.0975\,10^{-7}$ & continuum orbit projected\\
+128 & $7.5450\,10^{-9}$ & continuum orbit projected\\
+256 & $2.4575\,10^{-10}$ & continuum orbit projected\\\bottomrule
+\end{tabular}
+\end{center}
+Tighter temporal tolerances did not remove the spatial error. Total stock drift in the tight replay was below $4\,10^{-15}$.
+
+The independent variational solver uses real coordinates and the true signed period $2T$. An initial diagnostic around a merely truncated continuum orbit produced small apparent growing multipliers. Re-solving harmonic balance for each finite system removes that base-orbit defect; $D_N$ is adjusted within the same amplitude family and converges to $D$. At $N=32,64$, $a=.4$, and $N=64$, $a=.05$, there is no resolved multiplier outside the unit circle. The tight $N=64,a=.4$ run has orbit defect $3.12\,10^{-15}$, time-neutral residual $4.91\,10^{-15}$ and maximum multiplier modulus $1+2.58\,10^{-14}$. Its $\log|\det M|=-1.57\,10^{-8}$ records accumulated high-frequency integration error. Eigenvalue condition numbers and failed preliminary diagnostics are preserved. This is evidence for finite-dimensional spectral stability, not a continuum or nonlinear theorem.
+
+Twenty-period nonlinear perturbations include a symmetric carrier perturbation preserving $H,D,J,C$, a reflection-breaking carrier perturbation preserving $H,D,J$, native and receiver offsets changing $C$, and common-phase rotation. Distances minimized over orbit phase remain comparable to their initial scale; none establishes infinite-time orbital stability.
+
+The empty-launch campaign used actual zero carrier and receiver, $N=32,64$, horizons of $60T$, and DOP853 with relative tolerance $2\,10^{-10}$ and absolute tolerance $2\,10^{-12}$; the matched-offset case also used 100-fold tighter tolerances. Return minimization excludes $t\le T$ and retains complete signed states. The approximate best relative returns are:
+\begin{center}
+\begin{tabular}{lr}\toprule
+Preparation & Full-state return distance\\\midrule
+Dark real aligned control & $0$ (stationary)\\
+Original 05 native state, unloaded & $.0689$\\
+Matched $H,D,J$, different $C$ & $.1103$\\
+$(1,e^{.2i},1)$ & $.0315$\\
+$(1,i,1)$ & $.2175$\\\bottomrule
+\end{tabular}
+\end{center}
+Projected native/receiver returns are closer; most missing information remains in the carrier. These are bounded-window diagnostics, not proof of nonexistence at later times or proof of quasiperiodicity. Asymmetric paths have nonzero accumulated area, but no closed autonomous receiver loop is certified.
+
+\begin{figure}[p]
+\centering\includegraphics[width=\textwidth]{../evidence/research_summary.pdf}
+\caption{Independent investigation 06 calculations. Upper panels: genuinely empty launches and the offset receiver coordinate over 60 carrier circuits. Lower left: multiple frequencies in the offset receiver signal. Lower right: phase-minimized distances from the finite periodic branch over 20 signed periods. These plots summarize numerical evidence; none is a certificate of infinite recurrence or stability.}
+\end{figure}
+
+\FloatBarrier
+\section{Formal scope, time interpretation and remaining work}
+The pinned project uses Lean 4.37.0-rc2 and Mathlib revision
+\begin{center}\small\texttt{0c200c9b54fe785fbaeea52be8f47c60245788bc}.\end{center}
+Thirty-four theorem statements in seven modules build and undergo \texttt{\#print axioms}. Only standard Lean/Mathlib foundations are reported; there are no project axioms, proof placeholders or \texttt{native\_decide} calls. The theorem catalog includes exact assumptions and source locations.
+\begin{center}\small
+\begin{tabular}{p{.22\textwidth}p{.68\textwidth}}\toprule
+Module & Certified scope\\\midrule
+EMA & Closed form, difference propagation, signed blocks, finite nonsaturation\\
+Geometry & Cross commutator, orthogonality, fixed-yaw identities, squared factor\\
+Exchange & Power, bilinear/projection rate algebra, stock cancellation, norm mismatch\\
+InvariantSector & Two boost-integral derivative cancellations; curvature positivity and scalar stock consequences\\
+PeriodicBounds & Explicit rational multiplier/contraction estimates and tent-moment arithmetic\\
+PeriodicExistence & Unique fixed point conditional on a contracting self-map of a complete metric space\\
+History & Fourier-factor cancellation, two-port elimination, periodic-observer noninjectivity\\\bottomrule
+\end{tabular}
+\end{center}
+The concrete Wiener space, trigonometric and Taylor bounds, Green reconstruction, global PDE flow, Fourier jump argument, full word injectivity and Floquet conclusions are not claimed formally verified. The exact decimal-stock theorem concerns rational numbers written in the input table, not an exact certificate for floating estimates of an infinite-dimensional orbit.
+
+The recovered historical scalar models use, respectively, $\phi_t=\omega t+\kappa\tan(\rho_t-\rho_*)$ and
+\begin{equation}
+ \dot\phi=\omega+\kappa W(\rho),\qquad
+ \dot\rho=\nu(1-\rho)\sin(E_0+A\sin\phi).
+\end{equation}
+These are exact source equations, not already established reductions of RX. A positive phase rate can supply local ordered phase in its declared domain; a bounded periodic observation cannot count arbitrary circuits without an additional retained distinction. A known RX orbit provides phase modulo its period, and a sufficiently short injective trajectory segment can be calibrated locally. A periodic full state or stock is not a globally injective elapsed-time coordinate. Receiver path transport is invariant under increasing reparameterization of a prescribed path, whereas the complete RX propagation dynamics are not. No physical proper-time, spacetime or consciousness deduction is made.
+
+Future work is bounded to: (i) continuum orbital stability and neutral-mode structure; (ii) the empty-launch Fourier boundary-value problem for $P>T$; (iii) invariant measures on constrained launch leaves; (iv) certified autonomous closed receiver loops and their full ordered holonomy; (v) the missing formal analytic links; (vi) a precise mapping or obstruction to recursive-time models. The unchanged F-first hybrid is a separate follow-on, with native baseline increments accounted independently. These open questions remain outside the scope of this edition.
+
+\section*{Reproducibility and preservation}
+The companion directory contains all 14 hash-matched original inputs, matched archived kernel source, primary-source copies and provenance, unchanged script replays, exact commands and versions, a buildable pinned Lean project, new solver and analysis code, full sampled states, monodromy matrices, convergence/error records and failed attempts. \texttt{README.md} is the entry point; \texttt{REPRODUCE.md} gives standalone commands. \texttt{SOURCE\_AND\_CLAIM\_INDEX.json} connects claims to equations, sources, formal theorem names and evidence. The complete research package includes the Lean source and pinned dependencies, a source/rights ledger, original research notes, numerical evidence and a concise future list. Original documents and data are licensed CC BY 4.0; original software is Apache-2.0, with inherited notices retained. No production application is required or modified.
+
+\begin{thebibliography}{9}
+\bibitem{mim} H. F. Halld\'{o}rsson with GPT, \emph{Memory in Motion investigations 01--05}, research notes, scripts and raw results, 11 December 2026. Original bytes and manifest preserved in the companion bundle.
+\bibitem{rx} H. F. Halld\'{o}rsson, \emph{Reciprocal Chiral Exchange}, research edition v0.1. \href{https://github.com/pzychozen/trioctagon-physics/tree/273b1a6faaab19ea58748d00576439166eeef9ab/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1}{Published edition, manuscript and evidence}. The retained independent proof review is included in the research package.
+\bibitem{cap} H. F. Halld\'{o}rsson, \emph{Recoverable Transfer and Projection Capacity}, research edition v0.1. \href{https://github.com/pzychozen/trioctagon-physics/tree/54c0f6c419fa681e2c1e74a5ad2bb46df787bb93/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1}{Published edition, manuscript and evidence}.
+\bibitem{srg} \emph{SRG Shared Carrier 05; Exterior Observation 06; Source to Exterior 07; Temporal Directionality 08}, retained main reports, 18 October 2026. Related public synthesis: H. F. Halld\'{o}rsson, \emph{Paired Driving and Exterior Identifiability}, v0.1, \href{https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1}{published edition and source map}.
+\bibitem{transport} H. F. Halld\'{o}rsson, \emph{Spatial Observation and Causal Transport with Storage in the Reciprocal Chiral Exchange Candidate}, v0.1, \href{https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1}{published edition}; and \emph{Native Stepping and Exchange Cadence in the Reciprocal Chiral Exchange Candidate}, v0.1, \href{https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1}{published edition}. Corresponding independent proof reviews are retained.
+\bibitem{time} H. F. Halld\'{o}rsson with ChatGPT, \emph{Symmetry Preservation and Breakdown via Recursive Time in a Minimal Dynamical System}; and \emph{Continuous-Time Recursive Temporality and Analytical Bounds for Structured Symmetry Breaking}, 22 January 2026. Exact source excerpts and provenance preserved; no new audit of their full physical interpretation is asserted.
+\bibitem{qk} \emph{QK22 Observation Report}, 5 December 2026. Source parameters for the separate ideal logical reconstruction.
+\bibitem{lean} Lean and Mathlib, official installation and project documentation, \url{https://lean-lang.org/install/manual/}, \url{https://leanprover-community.github.io/install/project.html}. Accessed 11 December 2026; compatible toolchain and dependency revisions pinned in the bundle.
+\end{thebibliography}
+\end{document}

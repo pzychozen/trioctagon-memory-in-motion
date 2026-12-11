@@ -1,0 +1,150 @@
+[
+  {
+    "probe": 2,
+    "difference_count": 15,
+    "largest_absolute": [
+      {
+        "path": "/finite_resolution/1/range",
+        "old": 0.0050760400897805515,
+        "new": 0.0050760400897805645,
+        "abs_difference": 1.3010426069826053e-17
+      },
+      {
+        "path": "/srg_cancelled_history/convergence/0/U_A",
+        "old": 0.06235852907611364,
+        "new": 0.062358529076113646,
+        "abs_difference": 6.938893903907228e-18
+      },
+      {
+        "path": "/srg_cancelled_history/convergence/0/U_B",
+        "old": -0.06235852907611364,
+        "new": -0.062358529076113646,
+        "abs_difference": 6.938893903907228e-18
+      },
+      {
+        "path": "/srg_cancelled_history/convergence/4/U_A",
+        "old": 0.062358529064834134,
+        "new": 0.06235852906483413,
+        "abs_difference": 6.938893903907228e-18
+      },
+      {
+        "path": "/srg_cancelled_history/convergence/4/U_B",
+        "old": -0.062358529064834134,
+        "new": -0.06235852906483413,
+        "abs_difference": 6.938893903907228e-18
+      }
+    ],
+    "non_numeric": []
+  },
+  {
+    "probe": 3,
+    "difference_count": 4533,
+    "largest_absolute": [
+      {
+        "path": "/A/gram_error",
+        "old": 5.939866380977321e-06,
+        "new": 5.939866384530035e-06,
+        "abs_difference": 3.552713678800501e-15
+      },
+      {
+        "path": "/A/gram/0/0",
+        "old": 6.329180711569081,
+        "new": 6.3291807115690775,
+        "abs_difference": 3.552713678800501e-15
+      },
+      {
+        "path": "/A/gram/1/1",
+        "old": 6.329180711569082,
+        "new": 6.329180711569078,
+        "abs_difference": 3.552713678800501e-15
+      },
+      {
+        "path": "/B/gram_error",
+        "old": 5.939866380977321e-06,
+        "new": 5.939866384530035e-06,
+        "abs_difference": 3.552713678800501e-15
+      },
+      {
+        "path": "/B/gram/0/0",
+        "old": 6.329180711569081,
+        "new": 6.3291807115690775,
+        "abs_difference": 3.552713678800501e-15
+      }
+    ],
+    "non_numeric": []
+  },
+  {
+    "probe": 4,
+    "difference_count": 26091,
+    "largest_absolute": [
+      {
+        "path": "/coherent_example/small_times/0/holonomy_to_leading",
+        "old": 0.9626864289669699,
+        "new": 0.9784248127250756,
+        "abs_difference": 0.015738383758105767
+      },
+      {
+        "path": "/coherent_example/small_times/0/holonomy_relative_error",
+        "old": 0.06798724620084912,
+        "new": 0.061483824537765026,
+        "abs_difference": 0.00650342166308409
+      },
+      {
+        "path": "/autonomous/2/trace/1/holonomy_relative_error",
+        "old": 0.006178251108360602,
+        "new": 0.002539101609950797,
+        "abs_difference": 0.0036391494984098047
+      },
+      {
+        "path": "/autonomous/1/trace/1/holonomy_relative_error",
+        "old": 0.0026782471743394174,
+        "new": 0.004872502253080181,
+        "abs_difference": 0.0021942550787407635
+      },
+      {
+        "path": "/autonomous/1/trace/1/holonomy_to_leading",
+        "old": 0.9973555732886756,
+        "new": 0.9959517513812279,
+        "abs_difference": 0.0014038219074476999
+      }
+    ],
+    "non_numeric": []
+  },
+  {
+    "probe": 5,
+    "difference_count": 10976,
+    "largest_absolute": [
+      {
+        "path": "/empty_external_comparison/samples/76/energy_residual",
+        "old": -9.103828801926284e-15,
+        "new": -1.3322676295501878e-15,
+        "abs_difference": 7.771561172376096e-15
+      },
+      {
+        "path": "/empty_external_comparison/samples/74/energy_residual",
+        "old": -9.325873406851315e-15,
+        "new": -1.7763568394002505e-15,
+        "abs_difference": 7.549516567451064e-15
+      },
+      {
+        "path": "/empty_external_comparison/samples/73/energy_residual",
+        "old": -8.659739592076221e-15,
+        "new": -1.3322676295501878e-15,
+        "abs_difference": 7.327471962526033e-15
+      },
+      {
+        "path": "/empty_external_comparison/samples/65/energy_residual",
+        "old": -6.8833827526759706e-15,
+        "new": 2.220446049250313e-16,
+        "abs_difference": 7.105427357601002e-15
+      },
+      {
+        "path": "/empty_external_comparison/samples/70/energy_residual",
+        "old": -7.771561172376096e-15,
+        "new": -6.661338147750939e-16,
+        "abs_difference": 7.105427357601002e-15
+      }
+    ],
+    "non_numeric": []
+  }
+]

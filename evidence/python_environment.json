@@ -1,0 +1,9 @@
+{
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "python (private interpreter location omitted)",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "sympy": "1.14.0",
+  "threadpoolctl": "3.6.0",
+  "matplotlib": "3.10.9"
+}

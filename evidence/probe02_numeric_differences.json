@@ -1,0 +1,92 @@
+[
+  {
+    "path": "/finite_resolution/1/range",
+    "old": 0.0050760400897805515,
+    "new": 0.0050760400897805645,
+    "abs_difference": 1.3010426069826053e-17
+  },
+  {
+    "path": "/srg_cancelled_history/U_zero_delay_at_end_numeric",
+    "old": -4.36449046385882e-16,
+    "new": -4.36614965284141e-16,
+    "abs_difference": 1.6591889825901745e-19
+  },
+  {
+    "path": "/srg_cancelled_history/energy_final_numeric",
+    "old": 1.0360684292392035e-29,
+    "new": 1.0362799131762501e-29,
+    "abs_difference": 2.1148393704664742e-33
+  },
+  {
+    "path": "/srg_cancelled_history/convergence/0/U_A",
+    "old": 0.06235852907611364,
+    "new": 0.062358529076113646,
+    "abs_difference": 6.938893903907228e-18
+  },
+  {
+    "path": "/srg_cancelled_history/convergence/0/U_B",
+    "old": -0.06235852907611364,
+    "new": -0.062358529076113646,
+    "abs_difference": 6.938893903907228e-18
+  },
+  {
+    "path": "/srg_cancelled_history/convergence/4/U_A",
+    "old": 0.062358529064834134,
+    "new": 0.06235852906483413,
+    "abs_difference": 6.938893903907228e-18
+  },
+  {
+    "path": "/srg_cancelled_history/convergence/4/U_B",
+    "old": -0.062358529064834134,
+    "new": -0.06235852906483413,
+    "abs_difference": 6.938893903907228e-18
+  },
+  {
+    "path": "/srg_cancelled_history/post_cancellation_echo/5/U_A",
+    "old": 3.594961775876111e-10,
+    "new": 3.594961775876118e-10,
+    "abs_difference": 6.72084247699335e-25
+  },
+  {
+    "path": "/srg_positive_order/site_convergence/0/equatorial_R1_00/1/2",
+    "old": -0.01383615161594363,
+    "new": -0.013836151615943627,
+    "abs_difference": 3.469446951953614e-18
+  },
+  {
+    "path": "/srg_positive_order/site_convergence/1/offheight_Hplus1_00/1/1",
+    "old": -0.010374979811539247,
+    "new": -0.01037497981153925,
+    "abs_difference": 3.469446951953614e-18
+  },
+  {
+    "path": "/srg_positive_order/site_convergence/3/equatorial_R1_00/0/1",
+    "old": 0.052994478690906,
+    "new": 0.052994478690906004,
+    "abs_difference": 6.938893903907228e-18
+  },
+  {
+    "path": "/srg_positive_order/site_convergence/3/equatorial_R1_00/1/2",
+    "old": -0.013836151649353515,
+    "new": -0.013836151649353512,
+    "abs_difference": 3.469446951953614e-18
+  },
+  {
+    "path": "/srg_positive_order/site_convergence/3/offheight_Hplus1_00/0/1",
+    "old": -0.0108671027507704,
+    "new": -0.010867102750770399,
+    "abs_difference": 1.734723475976807e-18
+  },
+  {
+    "path": "/native_order/core_endpoint_difference_norm",
+    "old": 9.778216091419297e-16,
+    "new": 9.778216091419298e-16,
+    "abs_difference": 1.9721522630525295e-31
+  },
+  {
+    "path": "/native_order/core_endpoint_from_start",
+    "old": 6.968161936320038e-16,
+    "new": 6.96816193632004e-16,
+    "abs_difference": 1.9721522630525295e-31
+  }
+]

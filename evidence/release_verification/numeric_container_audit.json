@@ -1,0 +1,758 @@
+[
+  {
+    "file": "evidence/floquet_N16_a0.4_tol2e-10.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          74,
+          74
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          74
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          74,
+          74
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          74
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          74
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N32_a0.05_tol2e-10.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N32_a0.4_tol2e-10.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N32_a0.4_tol2e-10_finiteTrue.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          138,
+          138
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          138
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N64_a0.05_tol2e-10_finiteTrue.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N64_a0.4_tol2e-10.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N64_a0.4_tol2e-10_finiteTrue.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/floquet_N64_a0.4_tol2e-12_finiteTrue.npz",
+    "arrays": {
+      "monodromy": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "float64"
+      },
+      "eigenvalues": {
+        "shape": [
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "eigenvectors": {
+        "shape": [
+          266,
+          266
+        ],
+        "dtype": "complex128"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      },
+      "final": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_dark_N32_2T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          257
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          138,
+          257
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          257
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          257
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_matched_offset_N32_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          138,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_matched_offset_N64_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_matched_offset_N64_60T_tol2e-10.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_old_unloaded_N32_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          138,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_old_unloaded_N64_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_phase_0.2_N32_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          138,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_phase_0.2_N64_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_phase_1.5707963267948966_N32_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          138,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/launch_phase_1.5707963267948966_N64_60T.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "stocks": {
+        "shape": [
+          3,
+          7681
+        ],
+        "dtype": "float64"
+      },
+      "relative_return": {
+        "shape": [
+          7681
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/perturb_antisymmetric_carrier_N64.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          401
+        ],
+        "dtype": "float64"
+      },
+      "orbital_distance": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/perturb_common_phase_N64.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          401
+        ],
+        "dtype": "float64"
+      },
+      "orbital_distance": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/perturb_native_offset_N64.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          401
+        ],
+        "dtype": "float64"
+      },
+      "orbital_distance": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/perturb_receiver_offset_N64.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          401
+        ],
+        "dtype": "float64"
+      },
+      "orbital_distance": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  {
+    "file": "evidence/perturb_symmetric_carrier_N64.npz",
+    "arrays": {
+      "t": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "state": {
+        "shape": [
+          266,
+          401
+        ],
+        "dtype": "float64"
+      },
+      "orbital_distance": {
+        "shape": [
+          401
+        ],
+        "dtype": "float64"
+      },
+      "initial": {
+        "shape": [
+          266
+        ],
+        "dtype": "float64"
+      }
+    }
+  }
+]

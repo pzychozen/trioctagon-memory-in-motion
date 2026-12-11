@@ -1,0 +1,17 @@
+Memory in Motion v0.1
+Copyright 2026 Hilmir Frímann Halldórsson (original contributions).
+Mathematical and computational preparation with GPT and Codex.
+
+This distribution includes unmodified TriOctagon kernel software by
+Hilmir Frímann Halldórsson from pzychozen/trioctagon-physics,
+commit 83a7c0f5e21e1314a7fcf542dafebd2556433ff7, under Apache-2.0.
+Its original software-only license scope is preserved under licenses/.
+Public source identities and byte matches are recorded there as well.
+
+Original research documents and data are CC BY 4.0; original software
+is Apache-2.0. The licenses apply to the scopes in LICENSE_SCOPE.md.
+References and external dependencies retain their own rights.
+
+Publication preparation changed presentation, portable reproduction
+tooling and private-path metadata only. It did not extend the accepted
+scientific investigation or change the original kernel or probes.

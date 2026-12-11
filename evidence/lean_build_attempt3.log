@@ -1,0 +1,222 @@
+⚠ [18355/18371] Replayed MemoryInMotion.EMA
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/EMA.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.EMA`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/EMA.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18356/18371] Ran MemoryInMotion.EMA:irArts
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18357/18371] Replayed MemoryInMotion.Geometry
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/Geometry.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/Geometry.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18358/18371] Ran MemoryInMotion.Geometry:irArts
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18359/18371] Replayed MemoryInMotion.InvariantSector
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/InvariantSector.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.InvariantSector`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/InvariantSector.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18360/18371] Ran MemoryInMotion.InvariantSector:irArts
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18361/18371] Replayed MemoryInMotion.PeriodicBounds
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/PeriodicBounds.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.PeriodicBounds`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/PeriodicBounds.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18362/18371] Ran MemoryInMotion.PeriodicBounds:irArts
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18363/18371] Replayed MemoryInMotion.PeriodicExistence
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/PeriodicExistence.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.PeriodicExistence`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/PeriodicExistence.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18364/18371] Ran MemoryInMotion.PeriodicExistence:irArts
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18365/18371] Replayed MemoryInMotion.History
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/History.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.History`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/History.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/History.lean:8:52: missing space in the source
+
+This part of the code
+  'a*d-b*c ≠ 0)'
+should be written as
+  'a * d'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:9:11: missing space in the source
+
+This part of the code
+  'a*x+b*y=0) (h₂'
+should be written as
+  'a * x'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:9:28: missing space in the source
+
+This part of the code
+  'c*x+d*y=0) :'
+should be written as
+  'c * x'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:15:31: missing space in the source
+
+This part of the code
+  '(t+P)=f'
+should be written as
+  '(t + P)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:15:34: missing space in the source
+
+This part of the code
+  '(t+P)=f t)'
+should be written as
+  'P) = f'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/History.lean:21:51: missing space in the source
+
+This part of the code
+  '-Q=Q+integral)'
+should be written as
+  '-Q = Q'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18366/18371] Ran MemoryInMotion.History:irArts
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18367/18371] Built MemoryInMotion.Exchange (4.8s)
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion/Exchange.lean:2:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace MemoryInMotion.Exchange`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/Exchange.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: MemoryInMotion/Exchange.lean:20:50: missing space in the source
+
+This part of the code
+  'r₁^2=2*H₁)
+'
+should be written as
+  'r₁ ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: MemoryInMotion/Exchange.lean:21:12: missing space in the source
+
+This part of the code
+  'r₂^2=2*H₂) (h'
+should be written as
+  'r₂ ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18368/18371] Ran MemoryInMotion.Exchange:irArts
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18369/18371] Built MemoryInMotion (4.4s)
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18370/18371] Ran MemoryInMotion:irArts
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\EMA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\Geometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\InvariantSector.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\PeriodicExistence.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MemoryInMotion\History.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18371 jobs).

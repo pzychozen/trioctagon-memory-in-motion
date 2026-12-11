@@ -1,0 +1,12 @@
+.venv/
+.lake/
+__pycache__/
+*.pyc
+_reproduction*/
+_build/
+publication/render/
+*.aux
+*.out
+*.xdv
+Memory_in_Motion_v0.1_Research.zip
+dist/

@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/pzychozen/trioctagon-physics",
+  "commit": "83a7c0f5e21e1314a7fcf542dafebd2556433ff7",
+  "scope_url": "https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/LICENSE_SCOPE.md",
+  "license": "Apache-2.0",
+  "note": "All 20 included Python modules match public Git blobs exactly; see redistribution ledger."
+}

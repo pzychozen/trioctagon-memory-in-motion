@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rx",
+    "title": "Reciprocal Chiral Exchange",
+    "url": "https://github.com/pzychozen/trioctagon-physics/tree/273b1a6faaab19ea58748d00576439166eeef9ab/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1",
+    "verified_content_url": "https://raw.githubusercontent.com/pzychozen/trioctagon-physics/273b1a6faaab19ea58748d00576439166eeef9ab/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/README.md",
+    "http_status": 200,
+    "authentication": "none",
+    "content_sha256": "9d60eaf151ef453100eeb48c8dfa6f9b8d0119210b0aa480a88ba72900d40371",
+    "verified_date": "2026-12-11"
+  },
+  {
+    "id": "cap",
+    "title": "Recoverable Transfer and Projection Capacity",
+    "url": "https://github.com/pzychozen/trioctagon-physics/tree/54c0f6c419fa681e2c1e74a5ad2bb46df787bb93/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1",
+    "verified_content_url": "https://raw.githubusercontent.com/pzychozen/trioctagon-physics/54c0f6c419fa681e2c1e74a5ad2bb46df787bb93/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/README.md",
+    "http_status": 200,
+    "authentication": "none",
+    "content_sha256": "d890da0280baa83c192417b6b88402def21c387d02ec2234a88ef0829833a528",
+    "verified_date": "2026-12-11"
+  },
+  {
+    "id": "transport",
+    "title": "Spatial Observation and Causal Transport with Storage in the Reciprocal Chiral Exchange Candidate",
+    "url": "https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1",
+    "verified_content_url": "https://raw.githubusercontent.com/pzychozen/trioctagon-physics/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/README.md",
+    "http_status": 200,
+    "authentication": "none",
+    "content_sha256": "417ddc32dba4528a999c1f0c4bc19cd7b2a55a98bba802d989bcfac7288c9dd1",
+    "verified_date": "2026-12-11"
+  },
+  {
+    "id": "cadence",
+    "title": "Native Stepping and Exchange Cadence in the Reciprocal Chiral Exchange Candidate",
+    "url": "https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1",
+    "verified_content_url": "https://raw.githubusercontent.com/pzychozen/trioctagon-physics/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/README.md",
+    "http_status": 200,
+    "authentication": "none",
+    "content_sha256": "1f9ea0186afa2830e7728ab61a35aa2edaab013e08bba7082f5126fe2c76f5f6",
+    "verified_date": "2026-12-11"
+  },
+  {
+    "id": "srg",
+    "title": "Paired Driving and Exterior Identifiability",
+    "url": "https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1",
+    "verified_content_url": "https://raw.githubusercontent.com/pzychozen/trioctagon-physics/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1/README.md",
+    "http_status": 200,
+    "authentication": "none",
+    "content_sha256": "e87d3e462b0f64afe08ac81543dbdf86a0fbd7c5337ec62a022fdd7a46bb1aee",
+    "verified_date": "2026-12-11"
+  }
+]

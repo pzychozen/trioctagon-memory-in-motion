@@ -1,0 +1,14 @@
+{
+  "title": "Memory in Motion: Autonomous History, Observable Periods, and Obstructions to Empty-Carrier Recurrence",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "publication_date": "2026-12-11",
+  "version": "0.1",
+  "creators": [{"name": "Halldórsson, Hilmir Frímann"}],
+  "description": "Consolidated investigations 01–06, including the final research paper, original notes, analytical proofs, Python calculations, numerical evidence, full 34-theorem Lean source and pinned dependencies. Formal verification, analytical arguments, numerical evidence and physical hypotheses are distinguished. Original research documents/data are CC BY 4.0; original software and the inherited TriOctagon kernel are Apache-2.0 within the explicit LICENSE_SCOPE.md. No external peer review, physical validation or application integration is claimed.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["autonomous dynamics", "retained history", "periodic solutions", "Lean", "formal verification", "TriOctagon"],
+  "related_identifiers": [{"identifier": "https://github.com/pzychozen/trioctagon-memory-in-motion", "relation": "isSupplementedBy", "scheme": "url"}],
+  "notes": "The record license describes the research paper and data. Software components retain Apache-2.0 as specified in LICENSE_SCOPE.md and NOTICE. Prepared with assistance from GPT and Codex. No DOI has been assigned in this package."
+}

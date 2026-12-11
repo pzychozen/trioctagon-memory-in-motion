@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this version when reusing the research."
+title: "Memory in Motion: Autonomous History, Observable Periods, and Obstructions to Empty-Carrier Recurrence"
+type: dataset
+authors:
+  - family-names: "Halldórsson"
+    given-names: "Hilmir Frímann"
+version: "0.1"
+date-released: "2026-12-11"
+repository-code: "https://github.com/pzychozen/trioctagon-memory-in-motion"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+abstract: "Consolidated mathematical research, analytical proofs, 34 Lean theorem certificates, Python calculations and numerical evidence for Memory in Motion investigations 01–06. License scopes are defined in LICENSE_SCOPE.md."

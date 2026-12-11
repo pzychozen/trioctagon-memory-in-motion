@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-11",
+  "status_vocabulary": [
+    "LEAN_CHECKED",
+    "ANALYTIC_REVIEWED",
+    "NUMERICAL_EVIDENCE",
+    "UNRESOLVED",
+    "REFUTED_INTERPRETATION",
+    "PHYSICAL_HYPOTHESIS"
+  ],
+  "scientific_claims": [
+    {
+      "id": "RX-INVARIANTS",
+      "claim": "Conserved RX stock, native bilinear invariant and fixed-yaw projection invariant",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/RX_PROOF.md",
+        "inputs/sources/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY__projection.tex"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/solver_checks.json",
+      "formal_components": [
+        "MemoryInMotion.Exchange.native_power",
+        "MemoryInMotion.Exchange.bilinear_real_rate",
+        "MemoryInMotion.Exchange.bilinear_imag_rate",
+        "MemoryInMotion.Exchange.projection_rate",
+        "MemoryInMotion.Exchange.stock_cancellation"
+      ]
+    },
+    {
+      "id": "01-EMA",
+      "claim": "Stationary regular native family and EMA count/order identities",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/character_runtime/kernel_physics/dynamics.py",
+        "inputs/sources/character_runtime/kernel_physics/z_manifold.py"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe01_conda.stdout",
+      "formal_components": [
+        "MemoryInMotion.EMA.closed_form",
+        "MemoryInMotion.EMA.difference",
+        "MemoryInMotion.EMA.ordered_blocks",
+        "MemoryInMotion.EMA.finite_saturation_absent"
+      ]
+    },
+    {
+      "id": "02-ORDER",
+      "claim": "Equal native endpoints and finite binary-word injectivity",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/memory_motion_02_research_note.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe02_conda.stdout",
+      "formal_components": [
+        "MemoryInMotion.EMA.closed_form",
+        "MemoryInMotion.EMA.difference",
+        "MemoryInMotion.EMA.ordered_blocks",
+        "MemoryInMotion.EMA.finite_saturation_absent"
+      ]
+    },
+    {
+      "id": "02-C1C6",
+      "claim": "Zero terminal carrier and strict delayed contrast",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/EXTERIOR_OBSERVATION_20261018__primary_REPORT.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe02_conda.stdout",
+      "formal_components": []
+    },
+    {
+      "id": "02-QUANTUM",
+      "claim": "Conditional reference-destination information 0,1,2 bits",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/QK22.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe02_conda.stdout",
+      "formal_components": []
+    },
+    {
+      "id": "03-T",
+      "claim": "Dormant loaded transport and chronological moment",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/T_PROOF.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe03_conda.stdout",
+      "formal_components": []
+    },
+    {
+      "id": "04-ECHO",
+      "claim": "Endogenous early source contribution repeats under carrier translation",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/SHARED_CARRIER_20261018__primary_REPORT.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe04_conda.stdout",
+      "formal_components": []
+    },
+    {
+      "id": "04-GEOMETRY",
+      "claim": "Noncommuting receiver transport and autonomous t^6 area",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/memory_motion_04_research_note.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/probe04_conda.stdout",
+      "formal_components": [
+        "MemoryInMotion.V3.cross_commutator",
+        "MemoryInMotion.V3.cross_self",
+        "MemoryInMotion.V3.cross_orthogonal",
+        "MemoryInMotion.V3.fixed_yaw_cross",
+        "MemoryInMotion.V3.fixed_yaw_null",
+        "MemoryInMotion.V3.geometric_factor_squared"
+      ]
+    },
+    {
+      "id": "05-EXISTENCE",
+      "claim": "Prepared continuum periodic family for 0<a<=.4",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/memory_motion_05_research_note.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/memory_motion_probe_05_results.json",
+      "formal_components": [
+        "MemoryInMotion.PeriodicBounds.multiplier_tail_bounds",
+        "MemoryInMotion.PeriodicBounds.first_multiplier_lower",
+        "MemoryInMotion.PeriodicBounds.denominator_bound",
+        "MemoryInMotion.PeriodicBounds.parameter_bound",
+        "MemoryInMotion.PeriodicBounds.map_bound",
+        "MemoryInMotion.PeriodicBounds.contraction_bound",
+        "MemoryInMotion.PeriodicBounds.tent_first_moment",
+        "MemoryInMotion.PeriodicExistence.abstract_fixed_point"
+      ]
+    },
+    {
+      "id": "05-PERIODS",
+      "claim": "Minimum complete signed period 2T and receiver-stock period T",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/memory_motion_05_research_note.md"
+      ],
+      "review": "INDEPENDENT_REVIEW.md",
+      "evidence": "evidence/replays/memory_motion_probe_05_results.json",
+      "formal_components": [
+        "MemoryInMotion.PeriodicBounds.stock_second_harmonic_margin",
+        "MemoryInMotion.History.echo_sign_reversal"
+      ]
+    },
+    {
+      "id": "05-NEGATIVE",
+      "claim": "Unloaded comparison rules out recurrence for every empty launch",
+      "status": "REFUTED_INTERPRETATION",
+      "sources": [
+        "inputs/memory_motion_probe_05_results.json"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/derived_constants.json",
+      "formal_components": [
+        "MemoryInMotion.Exchange.energy_gap_norm",
+        "MemoryInMotion.InvariantSector.exact_decimal_stock_gap"
+      ]
+    },
+    {
+      "id": "06-I",
+      "claim": "Symmetric C integral, offset potential and same-leaf obstruction",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/RX_PROOF.md",
+        "inputs/sources/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY__projection.tex"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/derived_constants.json",
+      "formal_components": [
+        "MemoryInMotion.InvariantSector.boost_integral_derivative",
+        "MemoryInMotion.InvariantSector.boost_difference_derivative",
+        "MemoryInMotion.InvariantSector.potential_curvature_positive",
+        "MemoryInMotion.InvariantSector.zero_coordinate_exhausts_carrier"
+      ]
+    },
+    {
+      "id": "06-R1",
+      "claim": "No active empty-carrier return for 0<P<T in exact continuum model",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/SHARED_CARRIER_20261018__primary_REPORT.md"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": null,
+      "formal_components": [
+        "MemoryInMotion.History.fourier_return_iff",
+        "MemoryInMotion.History.two_port_moments"
+      ]
+    },
+    {
+      "id": "06-R2",
+      "claim": "No empty-carrier return at T in offset symmetric sector",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/memory_motion_05_research_note.md"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": null,
+      "formal_components": [
+        "MemoryInMotion.History.fourier_return_iff",
+        "MemoryInMotion.History.two_port_moments"
+      ]
+    },
+    {
+      "id": "06-VOLUME",
+      "claim": "Real Galerkin divergence zero and full-space measure recurrence",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "research/rx_experiments.py"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/solver_checks.json",
+      "formal_components": []
+    },
+    {
+      "id": "06-FLOQUET",
+      "claim": "No resolved unstable finite-branch multipliers in stated runs",
+      "status": "NUMERICAL_EVIDENCE",
+      "sources": [
+        "research/rx_experiments.py"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/floquet_N64_a0.4_tol2e-12_finiteTrue.json",
+      "formal_components": []
+    },
+    {
+      "id": "06-NONLINEAR",
+      "claim": "20-period invariant-labeled perturbations stay near the orbit",
+      "status": "NUMERICAL_EVIDENCE",
+      "sources": [
+        "research/rx_experiments.py"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/nonlinear_perturbations.json",
+      "formal_components": []
+    },
+    {
+      "id": "06-EMPTY",
+      "claim": "Partial returns and multiple frequencies from true empty launch",
+      "status": "NUMERICAL_EVIDENCE",
+      "sources": [
+        "research/rx_experiments.py"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/launch_matched_offset_N64_60T.json",
+      "formal_components": []
+    },
+    {
+      "id": "06-PDE-STABILITY",
+      "claim": "Continuum nonlinear orbital stability",
+      "status": "UNRESOLVED",
+      "sources": [],
+      "review": "FUTURE_RESEARCH.md",
+      "evidence": null,
+      "formal_components": []
+    },
+    {
+      "id": "06-EMPTY-PERIODIC",
+      "claim": "Exact nonstationary empty-launch orbit after T",
+      "status": "UNRESOLVED",
+      "sources": [],
+      "review": "FUTURE_RESEARCH.md",
+      "evidence": null,
+      "formal_components": []
+    },
+    {
+      "id": "06-CLOCK",
+      "claim": "No global injective clock from a periodic state/observer",
+      "status": "ANALYTIC_REVIEWED",
+      "sources": [
+        "inputs/sources/Continuous_time.txt",
+        "inputs/sources/Time_induced_symmetry.txt"
+      ],
+      "review": "research/NEW_RESULTS.md",
+      "evidence": "evidence/derived_constants.json",
+      "formal_components": [
+        "MemoryInMotion.History.periodic_observer_not_injective"
+      ]
+    },
+    {
+      "id": "PHYSICAL",
+      "claim": "Identification with physical proper time or physical energy",
+      "status": "PHYSICAL_HYPOTHESIS",
+      "sources": [],
+      "review": "publication/main.tex",
+      "evidence": null,
+      "formal_components": []
+    }
+  ],
+  "formal_theorems": [
+    {
+      "theorem": "MemoryInMotion.EMA.closed_form",
+      "file": "lean/MemoryInMotion/EMA.lean",
+      "line": 13,
+      "claim_ids": [
+        "01-EMA",
+        "02-ORDER"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem closed_form (a j m : ℝ) (n : ℕ) :\n    iterate a j m n = j + a ^ n * (m - j)",
+      "scope": "Affine recurrence with real scalar retention/innovation; theorems specify positivity/nonzero hypotheses where needed."
+    },
+    {
+      "theorem": "MemoryInMotion.EMA.difference",
+      "file": "lean/MemoryInMotion/EMA.lean",
+      "line": 19,
+      "claim_ids": [
+        "01-EMA",
+        "02-ORDER"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem difference (a j m₁ m₂ : ℝ) (n : ℕ) :\n    iterate a j m₁ n - iterate a j m₂ n = a ^ n * (m₁ - m₂)",
+      "scope": "Affine recurrence with real scalar retention/innovation; theorems specify positivity/nonzero hypotheses where needed."
+    },
+    {
+      "theorem": "MemoryInMotion.EMA.ordered_blocks",
+      "file": "lean/MemoryInMotion/EMA.lean",
+      "line": 23,
+      "claim_ids": [
+        "01-EMA",
+        "02-ORDER"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem ordered_blocks (a j : ℝ) (n h : ℕ) :\n    iterate a 0 (iterate a (-j) (iterate a j 0 n) n) h =\n      -j * (1 - a ^ n) ^ 2 * a ^ h",
+      "scope": "Affine recurrence with real scalar retention/innovation; theorems specify positivity/nonzero hypotheses where needed."
+    },
+    {
+      "theorem": "MemoryInMotion.EMA.finite_saturation_absent",
+      "file": "lean/MemoryInMotion/EMA.lean",
+      "line": 28,
+      "claim_ids": [
+        "01-EMA",
+        "02-ORDER"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem finite_saturation_absent (a j : ℝ) (ha : 0 < a) (hj : j ≠ 0) (n : ℕ) :\n    iterate a j 0 n ≠ j",
+      "scope": "Affine recurrence with real scalar retention/innovation; theorems specify positivity/nonzero hypotheses where needed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.cross_commutator",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 15,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem cross_commutator (u v x : V3) :\n    sub (cross u (cross v x)) (cross v (cross u x)) = cross (cross u v) x",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.cross_self",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 18,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem cross_self (u : V3) : cross u u = ⟨0,0,0⟩",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.cross_orthogonal",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 20,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem cross_orthogonal (u v : V3) : dot u (cross v u) = 0",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.fixed_yaw_cross",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 22,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem fixed_yaw_cross (s t : ℝ) :\n    cross ⟨s,s,t⟩ ⟨s,s,-t⟩ = ⟨-2*s*t,2*s*t,0⟩",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.fixed_yaw_null",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 25,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem fixed_yaw_null (s t : ℝ) :\n    dot ⟨s,s,t⟩ ⟨1,-1,0⟩ = 0",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.V3.geometric_factor_squared",
+      "file": "lean/MemoryInMotion/Geometry.lean",
+      "line": 27,
+      "claim_ids": [
+        "04-GEOMETRY"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem geometric_factor_squared : (4 * Real.sqrt 3 / 7) ^ 2 = (48:ℝ)/49",
+      "scope": "Explicit three-real-coordinate definitions; no PDE or receiver dynamics assumed."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.native_power",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 8,
+      "claim_ids": [
+        "RX-INVARIANTS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem native_power (a b w : V3) :\n    dot a (cross w b) - dot b (cross w a) = -2 * dot w (cross a b)",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.bilinear_real_rate",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 11,
+      "claim_ids": [
+        "RX-INVARIANTS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem bilinear_real_rate (a b w : V3) :\n    dot a (cross w b) + dot b (cross w a) = 0",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.bilinear_imag_rate",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 14,
+      "claim_ids": [
+        "RX-INVARIANTS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem bilinear_imag_rate (a b w : V3) :\n    dot (cross w b) b - dot a (cross w a) = 0",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.projection_rate",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 17,
+      "claim_ids": [
+        "RX-INVARIANTS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem projection_rate (a b : V3) (w₁ w₂ : ℝ) :\n    dot a (cross ⟨w₁,w₂,0⟩ b) - dot b (cross ⟨w₁,w₂,0⟩ a) -\n      2 * (a.z * (cross ⟨w₁,w₂,0⟩ b).z - b.z * (cross ⟨w₁,w₂,0⟩ a).z) = 0",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.stock_cancellation",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 21,
+      "claim_ids": [
+        "RX-INVARIANTS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem stock_cancellation (η κ f₁ f₂ z₁ z₂ y₁ y₂ : ℝ) :\n    -η*(f₁*y₁+f₂*y₂) + ((η*f₁-κ*z₁)*y₁+(η*f₂-κ*z₂)*y₂) +\n      κ*(z₁*y₁+z₂*y₂) = 0",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.Exchange.energy_gap_norm",
+      "file": "lean/MemoryInMotion/Exchange.lean",
+      "line": 24,
+      "claim_ids": [
+        "05-NEGATIVE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem energy_gap_norm (r₁ r₂ H₁ H₂ : ℝ) (h₁ : r₁^2=2*H₁)\n    (h₂ : r₂^2=2*H₂) (h : H₁ ≠ H₂) : r₁ ≠ r₂",
+      "scope": "Algebraic instantaneous rates in the declared real cross-product model. Does not formalize solution existence or integration in time."
+    },
+    {
+      "theorem": "MemoryInMotion.InvariantSector.boost_integral_derivative",
+      "file": "lean/MemoryInMotion/InvariantSector.lean",
+      "line": 9,
+      "claim_ids": [
+        "06-I"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem boost_integral_derivative {u v Z : ℝ → ℝ} {t g d : ℝ}\n    (hu : HasDerivAt u (g * v t * d) t)\n    (hv : HasDerivAt v (g * u t * d) t)\n    (hZ : HasDerivAt Z d t) :\n    HasDerivAt (fun s => Real.exp (-g * Z s) * (u s + v s)) 0 t",
+      "scope": "Local HasDerivAt hypotheses are precisely the boost ODE and receiver derivative; global constancy requires the analytical calculus link. Other lemmas are explicit scalar arithmetic."
+    },
+    {
+      "theorem": "MemoryInMotion.InvariantSector.boost_difference_derivative",
+      "file": "lean/MemoryInMotion/InvariantSector.lean",
+      "line": 19,
+      "claim_ids": [
+        "06-I"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem boost_difference_derivative {u v Z : ℝ → ℝ} {t g d : ℝ}\n    (hu : HasDerivAt u (g * v t * d) t)\n    (hv : HasDerivAt v (g * u t * d) t)\n    (hZ : HasDerivAt Z d t) :\n    HasDerivAt (fun s => Real.exp (g * Z s) * (u s - v s)) 0 t",
+      "scope": "Local HasDerivAt hypotheses are precisely the boost ODE and receiver derivative; global constancy requires the analytical calculus link. Other lemmas are explicit scalar arithmetic."
+    },
+    {
+      "theorem": "MemoryInMotion.InvariantSector.potential_curvature_positive",
+      "file": "lean/MemoryInMotion/InvariantSector.lean",
+      "line": 29,
+      "claim_ids": [
+        "06-I"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem potential_curvature_positive (D k Z δ : ℝ) (hD : 0 ≤ D) :\n    0 < 1 + D*k^2/2 * Real.cosh (k*(Z+δ))",
+      "scope": "Local HasDerivAt hypotheses are precisely the boost ODE and receiver derivative; global constancy requires the analytical calculus link. Other lemmas are explicit scalar arithmetic."
+    },
+    {
+      "theorem": "MemoryInMotion.InvariantSector.zero_coordinate_exhausts_carrier",
+      "file": "lean/MemoryInMotion/InvariantSector.lean",
+      "line": 34,
+      "claim_ids": [
+        "06-I"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem zero_coordinate_exhausts_carrier (V₀ HC H : ℝ)\n    (hinitial : H = V₀) (hnow : H = V₀ + HC) : HC = 0",
+      "scope": "Local HasDerivAt hypotheses are precisely the boost ODE and receiver derivative; global constancy requires the analytical calculus link. Other lemmas are explicit scalar arithmetic."
+    },
+    {
+      "theorem": "MemoryInMotion.InvariantSector.exact_decimal_stock_gap",
+      "file": "lean/MemoryInMotion/InvariantSector.lean",
+      "line": 37,
+      "claim_ids": [
+        "05-NEGATIVE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem exact_decimal_stock_gap :\n    (14607041730267196:ℚ)/10^16 - 12422575630156865/10^16 =\n      2184466100110331/10^16",
+      "scope": "Local HasDerivAt hypotheses are precisely the boost ODE and receiver derivative; global constancy requires the analytical calculus link. Other lemmas are explicit scalar arithmetic."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.multiplier_tail_bounds",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 8,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem multiplier_tail_bounds :\n    (7:ℚ)/30*(106/1000)+(538/1000)/3*(10/49)*(264576/100000) < 13/100 ∧\n    (7:ℚ)/30*(106/1000)+(538/1000)/5*(118/343)*(264576/100000) < 13/100 ∧\n    (7:ℚ)/30*(106/1000)+(538/1000)/7*(254/2401)*(264576/100000) < 13/100 ∧\n    2*(538:ℚ)/1000/9 < 13/100",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.first_multiplier_lower",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 13,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem first_multiplier_lower :\n    (2:ℚ)/5 < (535/1000)*(755/1000)*(1-4/1536)",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.denominator_bound",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 15,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem denominator_bound : 1-(1+(156:ℚ)/100)*(13/100) > 66/100",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.parameter_bound",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 16,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem parameter_bound : (3:ℚ)/2/(1-375/10000) < 156/100",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.map_bound",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 17,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem map_bound : (31:ℚ)/100*(375/10000) < 5/100",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.contraction_bound",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 18,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem contraction_bound :\n    (31:ℚ)/100*(104/1000) + (34/100)*((3/2)*(104/1000)/(1-375/10000)^2)*(375/10000)\n       < 4/100",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.stock_second_harmonic_margin",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 21,
+      "claim_ids": [
+        "05-PERIODS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem stock_second_harmonic_margin : (2+(5:ℚ)/100)*(5/100) < 1/2",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicBounds.tent_first_moment",
+      "file": "lean/MemoryInMotion/PeriodicBounds.lean",
+      "line": 24,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem tent_first_moment :\n    ((1:ℚ)/3-1/4+1/10) + ((2^2*4/6-2^3*4/6+2^4/4-2^5/30) -\n      (4/6-4/6+1/4-1/30)) = 7/30",
+      "scope": "Kernel-checked rational arithmetic conditional on the analytical estimates supplying those constants. Tent lemma checks antiderivative values, not an integral theorem."
+    },
+    {
+      "theorem": "MemoryInMotion.PeriodicExistence.abstract_fixed_point",
+      "file": "lean/MemoryInMotion/PeriodicExistence.lean",
+      "line": 9,
+      "claim_ids": [
+        "05-EXISTENCE"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem abstract_fixed_point {X : Type*} [MetricSpace X] [CompleteSpace X]\n    [Nonempty X] (F : X → X) (q : NNReal) (h : ContractingWith q F) :\n    ∃! x, F x = x",
+      "scope": "Complete nonempty metric space; an actual self-map with ContractingWith q. Does not define the concrete RX Wiener space or prove its analytic bounds."
+    },
+    {
+      "theorem": "MemoryInMotion.History.fourier_return_iff",
+      "file": "lean/MemoryInMotion/History.lean",
+      "line": 8,
+      "claim_ids": [
+        "06-R1",
+        "06-R2"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem fourier_return_iff (b phase moment : ℂ) (hb : b ≠ 0) :\n    b * Complex.exp phase * moment = 0 ↔ moment = 0",
+      "scope": "Nonzero profile coefficient/determinant for algebraic cancellation; periodicity with nonzero period for observer noninjectivity. No Fourier completeness theorem is asserted."
+    },
+    {
+      "theorem": "MemoryInMotion.History.two_port_moments",
+      "file": "lean/MemoryInMotion/History.lean",
+      "line": 12,
+      "claim_ids": [
+        "06-R1",
+        "06-R2"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem two_port_moments {a b c d x y : ℂ} (hdet : a*d-b*c ≠ 0)\n    (h₁ : a*x+b*y=0) (h₂ : c*x+d*y=0) : x=0 ∧ y=0",
+      "scope": "Nonzero profile coefficient/determinant for algebraic cancellation; periodicity with nonzero period for observer noninjectivity. No Fourier completeness theorem is asserted."
+    },
+    {
+      "theorem": "MemoryInMotion.History.periodic_observer_not_injective",
+      "file": "lean/MemoryInMotion/History.lean",
+      "line": 18,
+      "claim_ids": [
+        "06-CLOCK"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem periodic_observer_not_injective {X : Type*} (f : ℝ → X) (P : ℝ)\n    (hP : P ≠ 0) (h : ∀ t, f (t+P)=f t) : ¬ Function.Injective f",
+      "scope": "Nonzero profile coefficient/determinant for algebraic cancellation; periodicity with nonzero period for observer noninjectivity. No Fourier completeness theorem is asserted."
+    },
+    {
+      "theorem": "MemoryInMotion.History.echo_sign_reversal",
+      "file": "lean/MemoryInMotion/History.lean",
+      "line": 25,
+      "claim_ids": [
+        "05-PERIODS"
+      ],
+      "status": "LEAN_CHECKED",
+      "statement": "theorem echo_sign_reversal (Q integral : ℝ) (h : -Q=Q+integral) : integral = -2*Q",
+      "scope": "Nonzero profile coefficient/determinant for algebraic cancellation; periodicity with nonzero period for observer noninjectivity. No Fourier completeness theorem is asserted."
+    }
+  ],
+  "source_provenance": "evidence/source_provenance.json",
+  "reproduction": "REPRODUCE.md"
+}

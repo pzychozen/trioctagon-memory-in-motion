@@ -1,0 +1,10 @@
+{
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "sympy": "1.14.0",
+  "matplotlib": "3.10.9",
+  "threadpoolctl": "3.6.0",
+  "bundled_kernel": true,
+  "application_installation_required": false
+}

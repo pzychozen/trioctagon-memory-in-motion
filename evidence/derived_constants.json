@@ -1,0 +1,57 @@
+{
+  "prepared_D": 2.272816524833365,
+  "H": 1.460704173026719,
+  "removed_stock": 0.2184466100110325,
+  "removed_fraction": 0.14954883681778644,
+  "matched_norm": 1.709212785481503,
+  "matched_delta": 0.6908696945566484,
+  "matched_J": -2.272816524833365,
+  "accessible_interval": [
+    -0.796324903342211,
+    0
+  ],
+  "potential_minimum_Z": -0.39318189176063273,
+  "potential_minimum": 1.271738019901395,
+  "potential_curvature": 2.365076594168183,
+  "linearized_symmetric_frequencies": [
+    {
+      "angular_frequency": 0.9361810413797399,
+      "period": 6.7115066738795015,
+      "period_over_T": 1.9911739899064764
+    },
+    {
+      "angular_frequency": 2.2029111794219123,
+      "period": 2.8522190843974107,
+      "period_over_T": 0.8461981385595735
+    },
+    {
+      "angular_frequency": 3.735790857349169,
+      "period": 1.6818889351953683,
+      "period_over_T": 0.49898385927354044
+    },
+    {
+      "angular_frequency": 5.748639935511037,
+      "period": 1.092986406813637,
+      "period_over_T": 0.3242678895096226
+    },
+    {
+      "angular_frequency": 7.6213482672308,
+      "period": 0.8244191299058122,
+      "period_over_T": 0.24458918213380806
+    }
+  ],
+  "ema_resolution": [
+    {
+      "memory_absolute_resolution": 1e-08,
+      "last_adjacent_update_separation_above_resolution": 1356
+    },
+    {
+      "memory_absolute_resolution": 1e-12,
+      "last_adjacent_update_separation_above_resolution": 2273
+    },
+    {
+      "memory_absolute_resolution": 1.8565494471049694e-16,
+      "last_adjacent_update_separation_above_resolution": 3128
+    }
+  ]
+}
